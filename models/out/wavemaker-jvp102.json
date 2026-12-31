@@ -1,0 +1,142 @@
+{
+ "assembly": "wavemaker-jvp102",
+ "title": "SUNSUN JVP-102A wavemaker",
+ "model": "JVP-102A",
+ "camera": {
+  "turn": -34,
+  "tilt": 20
+ },
+ "size_mm": [
+  270,
+  83,
+  132.7
+ ],
+ "tris": 26142,
+ "ink_segments": 3360,
+ "parts": [
+  {
+   "id": "front-cage",
+   "label": "Nozzle and intake cage",
+   "tris": 5360,
+   "ink_segments": 1126,
+   "size_mm": [
+    53.9,
+    83,
+    87.2
+   ],
+   "explode_mm": 148.2,
+   "axis": "-X",
+   "order": 2,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "slot"
+   ]
+  },
+  {
+   "id": "rotor",
+   "label": "Propeller and magnet rotor",
+   "tris": 4550,
+   "ink_segments": 500,
+   "size_mm": [
+    94.6,
+    29.1,
+    35
+   ],
+   "explode_mm": 81.3,
+   "axis": "-X",
+   "order": 1,
+   "group": null,
+   "materials": [
+    "ferrite",
+    "pump-white",
+    "rubber",
+    "steel"
+   ]
+  },
+  {
+   "id": "motor-body",
+   "label": "Motor body and cable",
+   "tris": 2200,
+   "ink_segments": 560,
+   "size_mm": [
+    140.2,
+    77,
+    82.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 0,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "rubber",
+    "slot"
+   ]
+  },
+  {
+   "id": "mount",
+   "label": "Suction cup mount",
+   "tris": 8208,
+   "ink_segments": 604,
+   "size_mm": [
+    57.4,
+    57.4,
+    57.4
+   ],
+   "explode_mm": 46,
+   "axis": "+Z",
+   "order": 1003,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "silicone"
+   ]
+  },
+  {
+   "id": "magnet-base-inner",
+   "label": "Magnet base, inside half",
+   "tris": 4552,
+   "ink_segments": 434,
+   "size_mm": [
+    59,
+    58,
+    58
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1004,
+   "group": "magnet-base",
+   "materials": [
+    "abs-black"
+   ],
+   "option": true
+  },
+  {
+   "id": "magnet-base-outer",
+   "label": "Magnet base, outside half",
+   "tris": 1272,
+   "ink_segments": 136,
+   "size_mm": [
+    12,
+    56,
+    63.8
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1005,
+   "group": "magnet-base",
+   "materials": [
+    "abs-black"
+   ],
+   "option": true
+  }
+ ],
+ "unique_tris": 26142,
+ "web": {
+  "kb": 263,
+  "solid_tris": 26142,
+  "outline_tris": 11694,
+  "ink_segments": 3360
+ }
+}

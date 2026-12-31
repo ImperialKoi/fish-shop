@@ -1,0 +1,195 @@
+{
+ "assembly": "uv-h36",
+ "title": "JEBO UV-H36 UV clarifier",
+ "model": "UV-H36",
+ "camera": {
+  "turn": 28,
+  "tilt": 20
+ },
+ "size_mm": [
+  640.3,
+  171.5,
+  93
+ ],
+ "tris": 47480,
+ "ink_segments": 6544,
+ "parts": [
+  {
+   "id": "housing",
+   "label": "Housing",
+   "tris": 10320,
+   "ink_segments": 1208,
+   "size_mm": [
+    426,
+    83,
+    84.5
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 4,
+   "group": null,
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "barb-in",
+   "label": "Hose barb, 16/20/26 mm",
+   "tris": 6984,
+   "ink_segments": 756,
+   "size_mm": [
+    42,
+    94,
+    42.4
+   ],
+   "explode_mm": 64,
+   "axis": "-Y",
+   "order": 1001,
+   "group": "barb",
+   "materials": [
+    "barb-blue"
+   ]
+  },
+  {
+   "id": "barb-out",
+   "label": "Hose barb, 16/20/26 mm",
+   "tris": 6984,
+   "ink_segments": 756,
+   "size_mm": [
+    42,
+    94,
+    42.4
+   ],
+   "explode_mm": 64,
+   "axis": "-Y",
+   "order": 1002,
+   "group": "barb",
+   "materials": [
+    "barb-blue"
+   ]
+  },
+  {
+   "id": "clamp-1",
+   "label": "Mounting clamp",
+   "tris": 1424,
+   "ink_segments": 264,
+   "size_mm": [
+    23,
+    95,
+    87.1
+   ],
+   "explode_mm": 74,
+   "axis": "-Z",
+   "order": 1003,
+   "group": "clamp",
+   "materials": [
+    "abs-black",
+    "rubber"
+   ]
+  },
+  {
+   "id": "clamp-2",
+   "label": "Mounting clamp",
+   "tris": 1424,
+   "ink_segments": 264,
+   "size_mm": [
+    23,
+    95,
+    87.1
+   ],
+   "explode_mm": 74,
+   "axis": "-Z",
+   "order": 1004,
+   "group": "clamp",
+   "materials": [
+    "abs-black",
+    "rubber"
+   ]
+  },
+  {
+   "id": "housing-seal",
+   "label": "Silicone sealing ring",
+   "tris": 1280,
+   "ink_segments": 0,
+   "size_mm": [
+    4.4,
+    71.8,
+    71.8
+   ],
+   "explode_mm": 19.2,
+   "axis": "+X",
+   "order": 3,
+   "group": null,
+   "materials": [
+    "silicone-red"
+   ]
+  },
+  {
+   "id": "quartz-sleeve",
+   "label": "Quartz sleeve with holder",
+   "tris": 8216,
+   "ink_segments": 1124,
+   "size_mm": [
+    404,
+    66,
+    66
+   ],
+   "explode_mm": 439.4,
+   "axis": "+X",
+   "order": 2,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "quartz",
+    "silicone"
+   ]
+  },
+  {
+   "id": "uv-lamp",
+   "label": "UV-C lamp, 36 W",
+   "tris": 2308,
+   "ink_segments": 340,
+   "size_mm": [
+    411.6,
+    43,
+    23
+   ],
+   "explode_mm": 863.4,
+   "axis": "+X",
+   "order": 1,
+   "group": null,
+   "materials": [
+    "abs-white",
+    "brass",
+    "lamp-glass",
+    "steel"
+   ]
+  },
+  {
+   "id": "end-cap",
+   "label": "Screw cap with lamp holder",
+   "tris": 8540,
+   "ink_segments": 1832,
+   "size_mm": [
+    234.3,
+    84.8,
+    91.8
+   ],
+   "explode_mm": 930,
+   "axis": "+X",
+   "order": 0,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "rubber"
+   ]
+  }
+ ],
+ "unique_tris": 39072,
+ "web": {
+  "kb": 351,
+  "solid_tris": 39072,
+  "outline_tris": 14128,
+  "ink_segments": 5524
+ }
+}

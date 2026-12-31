@@ -1,0 +1,146 @@
+{
+ "assembly": "landing-extras",
+ "title": "Fish and lamp for the home page",
+ "size_mm": [
+  330.0,
+  215.0,
+  3151.0
+ ],
+ "tris": 8548,
+ "ink_segments": 1516,
+ "parts": [
+  {
+   "id": "clown",
+   "label": "Clownfish",
+   "tris": 1600,
+   "ink_segments": 514,
+   "size_mm": [
+    67.2,
+    10.6,
+    30.6
+   ],
+   "explode_mm": 0.0,
+   "axis": "+Z",
+   "order": 1000,
+   "group": null,
+   "materials": [
+    "clown",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "tang",
+   "label": "Yellow tang",
+   "tris": 1556,
+   "ink_segments": 272,
+   "size_mm": [
+    129.9,
+    13.5,
+    90.8
+   ],
+   "explode_mm": 0.0,
+   "axis": "+Z",
+   "order": 1001,
+   "group": null,
+   "materials": [
+    "fish-black",
+    "fish-white",
+    "tang"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "chromis",
+   "label": "Green chromis",
+   "tris": 616,
+   "ink_segments": 113,
+   "size_mm": [
+    48.8,
+    5.8,
+    21.6
+   ],
+   "explode_mm": 0.0,
+   "axis": "+Z",
+   "order": 1002,
+   "group": null,
+   "materials": [
+    "chromis",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "regal",
+   "label": "Regal tang",
+   "tris": 2916,
+   "ink_segments": 260,
+   "size_mm": [
+    117.6,
+    13.3,
+    52.2
+   ],
+   "explode_mm": 0.0,
+   "axis": "+Z",
+   "order": 1003,
+   "group": null,
+   "materials": [
+    "fish-black",
+    "fish-white",
+    "regal",
+    "regal-dark",
+    "tang"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "gramma",
+   "label": "Royal gramma",
+   "tris": 904,
+   "ink_segments": 197,
+   "size_mm": [
+    55.6,
+    6.7,
+    23.9
+   ],
+   "explode_mm": 0.0,
+   "axis": "+Z",
+   "order": 1004,
+   "group": null,
+   "materials": [
+    "fish-black",
+    "fish-white",
+    "gramma",
+    "tang"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "light",
+   "label": "Metal halide pendant",
+   "tris": 956,
+   "ink_segments": 160,
+   "size_mm": [
+    330.0,
+    215.0,
+    1700.0
+   ],
+   "explode_mm": 0.0,
+   "axis": "+Z",
+   "order": 1005,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "ceramic",
+    "halide",
+    "reflector",
+    "rubber",
+    "steel"
+   ],
+   "role": "machine"
+  }
+ ],
+ "unique_tris": 8548
+}

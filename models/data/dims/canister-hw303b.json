@@ -1,0 +1,236 @@
+{
+ "machine": "SUNSUN HW-303B external canister filter",
+ "how_to": "Measure the real part, change mm, set basis to measured. Then, from models/, run: tools/build.sh canister-hw303b",
+ "dims": {
+  "width_over_latches": {
+   "mm": 258,
+   "basis": "published",
+   "note": "WilTec distributor page and the SUNSUN manual table: 258 x 258 x 430 mm"
+  },
+  "overall_h": {
+   "mm": 430,
+   "basis": "published",
+   "note": "WilTec distributor page and the SUNSUN manual table: 258 x 258 x 430 mm. Taken as table to top of the taps"
+  },
+  "seam_z": {
+   "mm": 321.5,
+   "basis": "scaled-from-photo",
+   "note": "front photo of an HW-304 (same mouldings), set against its published 290 mm width: joint between bucket and head. Nudged so the whole filter is 430 mm tall"
+  },
+  "shell_h": {
+   "mm": 60,
+   "basis": "scaled-from-photo",
+   "note": "front photo of an HW-304 (same mouldings), set against its published 290 mm width"
+  },
+  "body_w_top": {
+   "mm": 211,
+   "basis": "scaled-from-photo",
+   "note": "front photo of an HW-304 (same mouldings), set against its published 290 mm width"
+  },
+  "body_w_bottom": {
+   "mm": 200,
+   "basis": "scaled-from-photo",
+   "note": "front photo of an HW-304 (same mouldings), set against its published 290 mm width"
+  },
+  "band_w": {
+   "mm": 232,
+   "basis": "scaled-from-photo",
+   "note": "front photo of an HW-304 (same mouldings), set against its published 290 mm width: flared collar at the top of the bucket"
+  },
+  "band_h": {
+   "mm": 58,
+   "basis": "scaled-from-photo",
+   "note": "front photo of an HW-304 (same mouldings), set against its published 290 mm width"
+  },
+  "plug_w": {
+   "mm": 214,
+   "basis": "derived",
+   "note": "From the main seal, sold as 240/230 mm and as 231.6/221 mm round. Laid around this outline that gives 211 to 220 mm across the flats"
+  },
+  "latch_w": {
+   "mm": 74,
+   "basis": "scaled-from-photo",
+   "note": "front photo of an HW-304 (same mouldings), set against its published 290 mm width"
+  },
+  "latch_l": {
+   "mm": 116,
+   "basis": "scaled-from-photo",
+   "note": "front photo of an HW-304 (same mouldings), set against its published 290 mm width"
+  },
+  "primer_d": {
+   "mm": 100,
+   "basis": "scaled-from-photo",
+   "note": "top photo of the HW-303B head, set against 258 mm"
+  },
+  "primer_y": {
+   "mm": 62,
+   "basis": "scaled-from-photo",
+   "note": "top photo of the HW-303B head, set against 258 mm and solved from a teardown photo of the underside of an HW-304 head, same family"
+  },
+  "window_x": {
+   "mm": 68,
+   "basis": "scaled-from-photo",
+   "note": "top photo of the HW-303B head, set against 258 mm"
+  },
+  "window_y": {
+   "mm": 2,
+   "basis": "scaled-from-photo",
+   "note": "top photo of the HW-303B head, set against 258 mm"
+  },
+  "recess_w": {
+   "mm": 133,
+   "basis": "scaled-from-photo",
+   "note": "top photo of the HW-303B head, set against 258 mm"
+  },
+  "recess_d": {
+   "mm": 72,
+   "basis": "scaled-from-photo",
+   "note": "top photo of the HW-303B head, set against 258 mm"
+  },
+  "recess_y": {
+   "mm": -60,
+   "basis": "scaled-from-photo",
+   "note": "top photo of the HW-303B head, set against 258 mm"
+  },
+  "tap_spacing": {
+   "mm": 65,
+   "basis": "scaled-from-photo",
+   "note": "top photo of the HW-303B head, set against 258 mm"
+  },
+  "tray_w": {
+   "mm": 197,
+   "basis": "third-party-measurement",
+   "note": "Forum owner of an HW-303B: basket 7.75 in wide, 8.75 in corner to corner"
+  },
+  "tray_d": {
+   "mm": 194,
+   "basis": "scaled-from-photo",
+   "note": "shop tray photo, depth 0.98 of width"
+  },
+  "tray_h": {
+   "mm": 76,
+   "basis": "third-party-measurement",
+   "note": "Same owner: 3.0 in high"
+  },
+  "tray_pitch": {
+   "mm": 71,
+   "basis": "guess",
+   "note": "How far the trays nest is not documented"
+  },
+  "port_x": {
+   "mm": 61,
+   "basis": "scaled-from-photo",
+   "note": "Shop tray lid photo: pipe centre 0.36 of the width from the tray centre in a straight line (61 and 35 mm). The underside photo of an HW-304 reads about 8 mm further out, but then pads and tray wall would not clear the pipe"
+  },
+  "port_y": {
+   "mm": -35,
+   "basis": "scaled-from-photo",
+   "note": "as port_x"
+  },
+  "port_d": {
+   "mm": 44,
+   "basis": "scaled-from-photo",
+   "note": "shop tray photo: 0.226 of tray width"
+  },
+  "rotor_x": {
+   "mm": -29,
+   "basis": "scaled-from-photo",
+   "note": "solved from a teardown photo of the underside of an HW-304 head, same family"
+  },
+  "rotor_y": {
+   "mm": -8,
+   "basis": "scaled-from-photo",
+   "note": "solved from a teardown photo of the underside of an HW-304 head, same family"
+  },
+  "rotor_len": {
+   "mm": 88.1,
+   "basis": "published",
+   "note": "manuals.plus copy of the shop's own HW-303 rotor leaflet. Its labels are mistranslated, so each number was matched to a feature by its proportion in the shop photo"
+  },
+  "rotor_body_l": {
+   "mm": 57.8,
+   "basis": "published",
+   "note": "manuals.plus copy of the shop's own HW-303 rotor leaflet. Its labels are mistranslated, so each number was matched to a feature by its proportion in the shop photo"
+  },
+  "magnet_d": {
+   "mm": 19,
+   "basis": "published",
+   "note": "manuals.plus copy of the shop's own HW-303 rotor leaflet. Its labels are mistranslated, so each number was matched to a feature by its proportion in the shop photo"
+  },
+  "magnet_l": {
+   "mm": 32.8,
+   "basis": "published",
+   "note": "manuals.plus copy of the shop's own HW-303 rotor leaflet. Its labels are mistranslated, so each number was matched to a feature by its proportion in the shop photo. Includes the white disc at the end of the magnet"
+  },
+  "blade_d": {
+   "mm": 42.5,
+   "basis": "published",
+   "note": "manuals.plus copy of the shop's own HW-303 rotor leaflet. Its labels are mistranslated, so each number was matched to a feature by its proportion in the shop photo"
+  },
+  "blade_h": {
+   "mm": 7.9,
+   "basis": "published",
+   "note": "manuals.plus copy of the shop's own HW-303 rotor leaflet. Its labels are mistranslated, so each number was matched to a feature by its proportion in the shop photo"
+  },
+  "shaft_d": {
+   "mm": 3.2,
+   "basis": "scaled-from-photo",
+   "note": "shop rotor photo. The HW-302 shaft photo is printed 2.5 mm x 64 mm"
+  },
+  "cover_d": {
+   "mm": 54,
+   "basis": "scaled-from-photo",
+   "note": "well ring solved from a teardown photo of the underside of an HW-304 head, same family"
+  },
+  "quartz_d": {
+   "mm": 32,
+   "basis": "scaled-from-photo",
+   "note": "shop photo, collar taken as 51 mm. CONFLICT: a distributor lists the HW-403B sleeve as 40 mm. Please measure"
+  },
+  "quartz_l": {
+   "mm": 150,
+   "basis": "guess",
+   "note": "Must hold a lamp whose glass is 129 mm long"
+  },
+  "collar_l": {
+   "mm": 17.1,
+   "basis": "derived",
+   "note": "rotor body 57.8 less magnet 32.8 less blades 7.9"
+  },
+  "opening_w": {
+   "mm": 84,
+   "basis": "scaled-from-photo",
+   "note": "large opening under the head: about 1.7 times as wide as the lamp socket in the HW-304 teardown photo"
+  },
+  "opening_d": {
+   "mm": 64,
+   "basis": "scaled-from-photo",
+   "note": "as opening_w, corrected for the camera angle"
+  },
+  "foot_h": {
+   "mm": 50,
+   "basis": "scaled-from-photo",
+   "note": "photo of the whole filter"
+  },
+  "foot_half": {
+   "mm": 43,
+   "basis": "scaled-from-photo",
+   "note": "photo of the whole filter: half the length of a corner foot, measured round the corner"
+  },
+  "slots_outer": {
+   "mm": 25,
+   "basis": "scaled-from-photo",
+   "note": "count, from the shop tray photo"
+  },
+  "slots_inner": {
+   "mm": 28,
+   "basis": "scaled-from-photo",
+   "note": "count, from the shop tray photo, plus a short slot at each end"
+  },
+  "ribs": {
+   "mm": 18,
+   "basis": "scaled-from-photo",
+   "note": "count, from the HW-304 teardown photo"
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "assembly": "dosing-mcd3",
+ "complete": [
+  "marine-color-dosing-pump-mcd-3-m-manage-up-to-6-channel-of-expansion-for-aquarium-lab-reef"
+ ],
+ "parts": {
+  "case": {
+   "products": [],
+   "note": "Sold only as the complete pump"
+  },
+  "front-panel": {
+   "products": [],
+   "note": "Sold only as the complete pump"
+  },
+  "motor-1": {
+   "products": [
+    "small-dosing-pump-dosing-pump-peristaltic-dosing-pump-for-aquarium-lab-spare"
+   ],
+   "note": "Sold as a motor with a head. The listing names no model, so the fit is not confirmed"
+  },
+  "motor-2": {
+   "products": [
+    "small-dosing-pump-dosing-pump-peristaltic-dosing-pump-for-aquarium-lab-spare"
+   ],
+   "note": "Sold as a motor with a head. The listing names no model, so the fit is not confirmed"
+  },
+  "motor-3": {
+   "products": [
+    "small-dosing-pump-dosing-pump-peristaltic-dosing-pump-for-aquarium-lab-spare"
+   ],
+   "note": "Sold as a motor with a head. The listing names no model, so the fit is not confirmed"
+  },
+  "pump-head-1": {
+   "products": [
+    "colorful-dosing-pump-head-spare-part-for-dosing-pump-working-with-dp-4-mc-03-m",
+    "5-pcs-colorful-dosing-pump-head-pumphead-spare-part-for-dosing-pump-hydroponic"
+   ],
+   "note": "Single head: listed for DP-4 and MC-03-M. Pack of five: no model listed. Confirm that they fit the MCD-3-M"
+  },
+  "pump-head-3": {
+   "products": [
+    "colorful-dosing-pump-head-spare-part-for-dosing-pump-working-with-dp-4-mc-03-m",
+    "5-pcs-colorful-dosing-pump-head-pumphead-spare-part-for-dosing-pump-hydroponic"
+   ],
+   "note": "Single head: listed for DP-4 and MC-03-M. Pack of five: no model listed. Confirm that they fit the MCD-3-M"
+  },
+  "head-base": {
+   "products": [
+    "colorful-dosing-pump-head-spare-part-for-dosing-pump-working-with-dp-4-mc-03-m",
+    "5-pcs-colorful-dosing-pump-head-pumphead-spare-part-for-dosing-pump-hydroponic"
+   ],
+   "note": "Single head: listed for DP-4 and MC-03-M. Pack of five: no model listed. Confirm that they fit the MCD-3-M"
+  },
+  "rollers": {
+   "products": [
+    "colorful-dosing-pump-head-spare-part-for-dosing-pump-working-with-dp-4-mc-03-m",
+    "5-pcs-colorful-dosing-pump-head-pumphead-spare-part-for-dosing-pump-hydroponic"
+   ],
+   "note": "Single head: listed for DP-4 and MC-03-M. Pack of five: no model listed. Confirm that they fit the MCD-3-M"
+  },
+  "tube-loop": {
+   "products": [
+    "colorful-food-level-silica-gel-dosing-pump-tubing-200cm-length-id-od-3mm-5mm"
+   ],
+   "note": "Pump heads are sold without tubing. This tubing is 3 x 5 mm and names no model, so confirm the size"
+  },
+  "head-cap": {
+   "products": [
+    "colorful-dosing-pump-head-spare-part-for-dosing-pump-working-with-dp-4-mc-03-m",
+    "5-pcs-colorful-dosing-pump-head-pumphead-spare-part-for-dosing-pump-hydroponic"
+   ],
+   "note": "Single head: listed for DP-4 and MC-03-M. Pack of five: no model listed. Confirm that they fit the MCD-3-M"
+  },
+  "tubing": {
+   "products": [
+    "colorful-food-level-silica-gel-dosing-pump-tubing-200cm-length-id-od-3mm-5mm"
+   ]
+  },
+  "reservoir": {
+   "products": [
+    "dosing-pump-scale-liquid-storage-bucket-with-scale-2-5-liters-acrylic-made"
+   ]
+  },
+  "reservoir-lid": {
+   "products": [
+    "spare-part-for-dosing-pump-liquid-container-lid-cover-orange-color-7cm-diameter"
+   ]
+  },
+  "reservoir-barb": {
+   "products": [
+    "3-pcs-dosing-pump-liquid-container-spare-part-the-connector-with-hard-tube"
+   ]
+  },
+  "tube-holder": {
+   "products": [
+    "the-soft-tube-fixture-holder-for-dosing-pump-4-tubes-version"
+   ]
+  }
+ },
+ "symptoms": [
+  {
+   "say": "It doses the wrong amount",
+   "parts": [
+    "tube-loop",
+    "head-base",
+    "rollers",
+    "head-cap",
+    "pump-head-1",
+    "pump-head-3"
+   ],
+   "because": "The tube inside the head wears flat, and worn rollers slip.",
+   "source": [
+    {
+     "catalogue": "colorful-dosing-pump-head-spare-part-for-dosing-pump-working-with-dp-4-mc-03-m"
+    },
+    {
+     "catalogue": "colorful-food-level-silica-gel-dosing-pump-tubing-200cm-length-id-od-3mm-5mm"
+    }
+   ]
+  },
+  {
+   "say": "It has stopped dosing",
+   "parts": [
+    "pump-head-1",
+    "pump-head-3",
+    "head-base",
+    "rollers",
+    "motor-1",
+    "motor-2",
+    "motor-3"
+   ],
+   "because": "A worn head, or a motor that no longer turns it.",
+   "source": [
+    {
+     "catalogue": "colorful-dosing-pump-head-spare-part-for-dosing-pump-working-with-dp-4-mc-03-m"
+    },
+    {
+     "catalogue": "small-dosing-pump-dosing-pump-peristaltic-dosing-pump-for-aquarium-lab-spare"
+    }
+   ]
+  },
+  {
+   "say": "It leaks at the pump head",
+   "parts": [
+    "tube-loop"
+   ],
+   "because": "The pump tube has split.",
+   "source": [
+    {
+     "catalogue": "colorful-food-level-silica-gel-dosing-pump-tubing-200cm-length-id-od-3mm-5mm"
+    }
+   ]
+  },
+  {
+   "say": "It leaks at the reservoir",
+   "parts": [
+    "reservoir-barb"
+   ],
+   "because": "A loose connector.",
+   "source": [
+    {
+     "catalogue": "3-pcs-dosing-pump-liquid-container-spare-part-the-connector-with-hard-tube"
+    }
+   ]
+  }
+ ],
+ "check_with_owner": [
+  "The lid listing says 7 cm. The lid in the 2.5 litre photo scales to about 8 cm. Is it the same lid?",
+  "Is MC-03-M an older name for the MCD-3-M?"
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "assembly": "canister-hw303b",
+ "title": "SUNSUN HW-303B canister filter",
+ "model": "HW-303B",
+ "camera": {
+  "turn": 32,
+  "tilt": 20
+ },
+ "size_mm": [
+  259.2,
+  292.8,
+  429.9
+ ],
+ "tris": 137929,
+ "ink_segments": 19642,
+ "parts": [
+  {
+   "id": "valve-block",
+   "label": "Inlet and outlet valve",
+   "tris": 11652,
+   "ink_segments": 1560,
+   "size_mm": [
+    116.7,
+    52.7,
+    93.8
+   ],
+   "explode_mm": 970.1,
+   "axis": "+Z",
+   "order": 0,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "rubber"
+   ]
+  },
+  {
+   "id": "primer",
+   "label": "Primer button",
+   "tris": 4200,
+   "ink_segments": 432,
+   "size_mm": [
+    100,
+    100,
+    36
+   ],
+   "explode_mm": 885.1,
+   "axis": "+Z",
+   "order": 1,
+   "group": null,
+   "materials": [
+    "abs-grey",
+    "button-blue"
+   ]
+  },
+  {
+   "id": "pump-head",
+   "label": "Pump head",
+   "tris": 23336,
+   "ink_segments": 2823,
+   "size_mm": [
+    258,
+    292.2,
+    132
+   ],
+   "explode_mm": 837.1,
+   "axis": "+Z",
+   "order": 2,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "abs-white",
+    "quartz",
+    "rubber",
+    "slot",
+    "uv-glow"
+   ]
+  },
+  {
+   "id": "uv-lamp",
+   "label": "UV lamp, 9 W G23",
+   "tris": 2332,
+   "ink_segments": 328,
+   "size_mm": [
+    33.5,
+    18.5,
+    167
+   ],
+   "explode_mm": 756.1,
+   "axis": "+Z",
+   "order": 3,
+   "group": null,
+   "materials": [
+    "abs-light",
+    "abs-white",
+    "brass",
+    "lamp-glass",
+    "steel"
+   ]
+  },
+  {
+   "id": "quartz-tube",
+   "label": "Waterproof quartz tube",
+   "tris": 5432,
+   "ink_segments": 440,
+   "size_mm": [
+    46.8,
+    46.8,
+    150
+   ],
+   "explode_mm": 613.1,
+   "axis": "+Z",
+   "order": 4,
+   "group": null,
+   "materials": [
+    "quartz",
+    "silicone",
+    "silicone-red"
+   ]
+  },
+  {
+   "id": "rotor",
+   "label": "Impeller rotor",
+   "tris": 4512,
+   "ink_segments": 744,
+   "size_mm": [
+    37.5,
+    42.5,
+    60.4
+   ],
+   "explode_mm": 525.6,
+   "axis": "+Z",
+   "order": 7,
+   "group": null,
+   "materials": [
+    "ferrite",
+    "pump-white",
+    "rotor-yellow"
+   ]
+  },
+  {
+   "id": "bush-top",
+   "label": "Rubber bush",
+   "tris": 792,
+   "ink_segments": 96,
+   "size_mm": [
+    7.4,
+    7.4,
+    9.3
+   ],
+   "explode_mm": 635.4,
+   "axis": "+Z",
+   "order": 5,
+   "group": null,
+   "materials": [
+    "rubber"
+   ]
+  },
+  {
+   "id": "shaft",
+   "label": "Ceramic shaft",
+   "tris": 256,
+   "ink_segments": 32,
+   "size_mm": [
+    3.2,
+    3.2,
+    85.1
+   ],
+   "explode_mm": 619.6,
+   "axis": "+Z",
+   "order": 6,
+   "group": null,
+   "materials": [
+    "ceramic"
+   ]
+  },
+  {
+   "id": "bush-bottom",
+   "label": "Rubber bush",
+   "tris": 792,
+   "ink_segments": 96,
+   "size_mm": [
+    7.4,
+    7.4,
+    9.3
+   ],
+   "explode_mm": 511.4,
+   "axis": "+Z",
+   "order": 8,
+   "group": null,
+   "materials": [
+    "rubber"
+   ]
+  },
+  {
+   "id": "cover-gasket",
+   "label": "Rotor cover gasket",
+   "tris": 960,
+   "ink_segments": 0,
+   "size_mm": [
+    51.1,
+    51.1,
+    2.3
+   ],
+   "explode_mm": 498.3,
+   "axis": "+Z",
+   "order": 9,
+   "group": null,
+   "materials": [
+    "rubber"
+   ]
+  },
+  {
+   "id": "rotor-cover",
+   "label": "Rotor cover",
+   "tris": 6056,
+   "ink_segments": 772,
+   "size_mm": [
+    62.8,
+    54,
+    11
+   ],
+   "explode_mm": 484.6,
+   "axis": "+Z",
+   "order": 10,
+   "group": null,
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "head-seal",
+   "label": "Main sealing ring",
+   "tris": 1920,
+   "ink_segments": 0,
+   "size_mm": [
+    217,
+    217,
+    5.1
+   ],
+   "explode_mm": 416.6,
+   "axis": "+Z",
+   "order": 11,
+   "group": null,
+   "materials": [
+    "rubber"
+   ]
+  },
+  {
+   "id": "tray-lid",
+   "label": "Top tray lid",
+   "tris": 11288,
+   "ink_segments": 2610,
+   "size_mm": [
+    195,
+    192,
+    11
+   ],
+   "explode_mm": 464,
+   "axis": "+Z",
+   "order": 12,
+   "group": null,
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "floss-pad",
+   "label": "Fine filter pad",
+   "tris": 1392,
+   "ink_segments": 363,
+   "size_mm": [
+    179.7,
+    177,
+    8
+   ],
+   "explode_mm": 456,
+   "axis": "+Z",
+   "order": 13,
+   "group": null,
+   "materials": [
+    "floss-white"
+   ]
+  },
+  {
+   "id": "foam-pad",
+   "label": "Coarse foam pad",
+   "tris": 1392,
+   "ink_segments": 1144,
+   "size_mm": [
+    179.7,
+    177,
+    20
+   ],
+   "explode_mm": 468,
+   "axis": "+Z",
+   "order": 14,
+   "group": null,
+   "materials": [
+    "foam-blue"
+   ]
+  },
+  {
+   "id": "tray-1",
+   "label": "Media tray",
+   "tris": 11236,
+   "ink_segments": 2338,
+   "size_mm": [
+    197,
+    194,
+    76
+   ],
+   "explode_mm": 382,
+   "axis": "+Z",
+   "order": 15,
+   "group": "tray",
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "tray-2",
+   "label": "Media tray",
+   "tris": 11236,
+   "ink_segments": 2338,
+   "size_mm": [
+    197,
+    194,
+    76
+   ],
+   "explode_mm": 357,
+   "axis": "+Z",
+   "order": 16,
+   "group": "tray",
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "tray-3",
+   "label": "Media tray",
+   "tris": 11236,
+   "ink_segments": 2338,
+   "size_mm": [
+    197,
+    194,
+    76
+   ],
+   "explode_mm": 332,
+   "axis": "+Z",
+   "order": 17,
+   "group": "tray",
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "latch-front",
+   "label": "Pressing buckle",
+   "tris": 2576,
+   "ink_segments": 65,
+   "size_mm": [
+    74,
+    22.3,
+    116
+   ],
+   "explode_mm": 95,
+   "axis": "-Y",
+   "order": 1018,
+   "group": "latch",
+   "materials": [
+    "abs-grey",
+    "steel"
+   ]
+  },
+  {
+   "id": "latch-right",
+   "label": "Pressing buckle",
+   "tris": 2576,
+   "ink_segments": 66,
+   "size_mm": [
+    22.3,
+    74,
+    116
+   ],
+   "explode_mm": 95,
+   "axis": "+X",
+   "order": 1019,
+   "group": "latch",
+   "materials": [
+    "abs-grey",
+    "steel"
+   ]
+  },
+  {
+   "id": "latch-back",
+   "label": "Pressing buckle",
+   "tris": 2576,
+   "ink_segments": 66,
+   "size_mm": [
+    74,
+    22.3,
+    116
+   ],
+   "explode_mm": 95,
+   "axis": "+Y",
+   "order": 1020,
+   "group": "latch",
+   "materials": [
+    "abs-grey",
+    "steel"
+   ]
+  },
+  {
+   "id": "latch-left",
+   "label": "Pressing buckle",
+   "tris": 2576,
+   "ink_segments": 66,
+   "size_mm": [
+    22.3,
+    74,
+    116
+   ],
+   "explode_mm": 95,
+   "axis": "-X",
+   "order": 1021,
+   "group": "latch",
+   "materials": [
+    "abs-grey",
+    "steel"
+   ]
+  },
+  {
+   "id": "bucket",
+   "label": "Canister body",
+   "tris": 17605,
+   "ink_segments": 925,
+   "size_mm": [
+    258,
+    258,
+    321.1
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 18,
+   "group": null,
+   "materials": [
+    "abs-grey",
+    "abs-white"
+   ]
+  }
+ ],
+ "unique_tris": 107729,
+ "web": {
+  "kb": 1156,
+  "solid_tris": 107729,
+  "outline_tris": 59899,
+  "ink_segments": 14670
+ }
+}

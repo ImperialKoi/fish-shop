@@ -1,0 +1,9 @@
+/feed.xml
+/fr/feed.xml
+/es/feed.xml
+/ru/feed.xml
+/llms.txt
+/sitemap-ru.xml
+/sitemap-fr.xml
+/sitemap-es.xml
+/healthz

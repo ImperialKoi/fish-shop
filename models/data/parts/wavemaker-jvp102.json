@@ -1,0 +1,100 @@
+{
+ "assembly": "wavemaker-jvp102",
+ "complete": [
+  "jvp-102a-1300-gph-aquarium-circulation-pump-wavemaker-powerhead-submersible-nib"
+ ],
+ "parts": {
+  "front-cage": {
+   "products": [],
+   "note": "Sold only as the complete pump"
+  },
+  "rotor": {
+   "products": [
+    "sunsun-jvp-110-101-102-201-201-pump-rotor-manufacturer-spare-part-brand-new"
+   ]
+  },
+  "motor-body": {
+   "products": [],
+   "note": "Sold only as the complete pump"
+  },
+  "mount": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "magnet-base-inner": {
+   "products": [
+    "sunsun-waver-maker-pump-magnet-base-for-jvp-101-102-201-202-super-strong-magnet"
+   ]
+  },
+  "magnet-base-outer": {
+   "products": [
+    "sunsun-waver-maker-pump-magnet-base-for-jvp-101-102-201-202-super-strong-magnet"
+   ]
+  }
+ },
+ "symptoms": [
+  {
+   "say": "It hums but does not spin",
+   "parts": [
+    "rotor"
+   ],
+   "because": "Usually a worn rotor.",
+   "source": [
+    {
+     "catalogue": "sunsun-jvp-110-101-102-201-201-pump-rotor-manufacturer-spare-part-brand-new"
+    }
+   ]
+  },
+  {
+   "say": "It rattles",
+   "parts": [
+    "rotor"
+   ],
+   "because": "Look for a loose propeller, a cracked part or a missing rubber end bush.",
+   "source": [
+    {
+     "catalogue": "sunsun-jvp-110-101-102-201-201-pump-rotor-manufacturer-spare-part-brand-new"
+    },
+    {
+     "reasoning": "Follows from how the part works. No source found yet, so have someone who repairs these confirm it."
+    }
+   ]
+  },
+  {
+   "say": "It keeps falling off the glass",
+   "parts": [
+    "mount",
+    "magnet-base-inner",
+    "magnet-base-outer"
+   ],
+   "because": "Suction cups harden with age. The magnet base replaces them.",
+   "source": [
+    {
+     "catalogue": "sunsun-waver-maker-pump-magnet-base-for-jvp-101-102-201-202-super-strong-magnet"
+    },
+    {
+     "reasoning": "Follows from how the part works. No source found yet, so have someone who repairs these confirm it."
+    }
+   ]
+  },
+  {
+   "say": "Weak flow",
+   "parts": [
+    "rotor",
+    "front-cage"
+   ],
+   "because": "Clear the slots first, then check the rotor.",
+   "source": [
+    {
+     "catalogue": "sunsun-jvp-110-101-102-201-201-pump-rotor-manufacturer-spare-part-brand-new"
+    },
+    {
+     "reasoning": "Follows from how the part works. No source found yet, so have someone who repairs these confirm it."
+    }
+   ]
+  }
+ ],
+ "check_with_owner": [
+  "The JVP-102A page says \"with a magnetic mount\", but its photo shows a suction cup. Which one is in the box?"
+ ]
+}

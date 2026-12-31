@@ -1,0 +1,342 @@
+{
+ "assembly": "dosing-mcd3",
+ "title": "Marine Color MCD-3-M dosing station",
+ "model": "MCD-3-M",
+ "camera": {
+  "turn": -26,
+  "tilt": 24
+ },
+ "size_mm": [
+  538,
+  196,
+  245
+ ],
+ "tris": 79394,
+ "ink_segments": 9250,
+ "parts": [
+  {
+   "id": "case",
+   "label": "Case",
+   "tris": 1278,
+   "ink_segments": 240,
+   "size_mm": [
+    220,
+    140,
+    63
+   ],
+   "explode_mm": 93.2,
+   "axis": "+Y",
+   "order": 0,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "rubber",
+    "slot"
+   ]
+  },
+  {
+   "id": "front-panel",
+   "label": "Front panel",
+   "tris": 3852,
+   "ink_segments": 468,
+   "size_mm": [
+    209,
+    3.3,
+    50.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 2,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "key-green",
+    "key-yellow",
+    "lcd",
+    "panel-cyan",
+    "print-dark",
+    "print-white"
+   ]
+  },
+  {
+   "id": "motor-2",
+   "label": "Pump motor",
+   "tris": 2984,
+   "ink_segments": 376,
+   "size_mm": [
+    27.7,
+    53,
+    27.7
+   ],
+   "explode_mm": 25.8,
+   "axis": "+Y",
+   "order": 1,
+   "group": "motor",
+   "materials": [
+    "abs-black",
+    "brass",
+    "slot",
+    "steel"
+   ]
+  },
+  {
+   "id": "motor-1",
+   "label": "Pump motor",
+   "tris": 2984,
+   "ink_segments": 376,
+   "size_mm": [
+    27.7,
+    53,
+    27.7
+   ],
+   "explode_mm": 25.8,
+   "axis": "+Y",
+   "order": 1,
+   "group": "motor",
+   "materials": [
+    "abs-black",
+    "brass",
+    "slot",
+    "steel"
+   ]
+  },
+  {
+   "id": "motor-3",
+   "label": "Pump motor",
+   "tris": 2984,
+   "ink_segments": 376,
+   "size_mm": [
+    27.7,
+    53,
+    27.7
+   ],
+   "explode_mm": 25.8,
+   "axis": "+Y",
+   "order": 1,
+   "group": "motor",
+   "materials": [
+    "abs-black",
+    "brass",
+    "slot",
+    "steel"
+   ]
+  },
+  {
+   "id": "pump-head-1",
+   "label": "Pump head",
+   "tris": 13576,
+   "ink_segments": 1416,
+   "size_mm": [
+    38.6,
+    15.2,
+    60.3
+   ],
+   "explode_mm": 21.3,
+   "axis": "-Y",
+   "order": 3,
+   "group": "pump-head",
+   "materials": [
+    "abs-black",
+    "pump-white",
+    "silicone"
+   ]
+  },
+  {
+   "id": "pump-head-3",
+   "label": "Pump head",
+   "tris": 13576,
+   "ink_segments": 1416,
+   "size_mm": [
+    38.6,
+    15.2,
+    60.3
+   ],
+   "explode_mm": 21.3,
+   "axis": "-Y",
+   "order": 3,
+   "group": "pump-head",
+   "materials": [
+    "abs-black",
+    "pump-white",
+    "silicone"
+   ]
+  },
+  {
+   "id": "head-base",
+   "label": "Pump head body",
+   "tris": 3380,
+   "ink_segments": 448,
+   "size_mm": [
+    38.6,
+    9.4,
+    40.8
+   ],
+   "explode_mm": 21.3,
+   "axis": "-Y",
+   "order": 3,
+   "group": "pump-head-2",
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "rollers",
+   "label": "Roller set",
+   "tris": 1248,
+   "ink_segments": 156,
+   "size_mm": [
+    18,
+    9,
+    16.7
+   ],
+   "explode_mm": 53.7,
+   "axis": "-Y",
+   "order": 4,
+   "group": "pump-head-2",
+   "materials": [
+    "pump-white"
+   ]
+  },
+  {
+   "id": "tube-loop",
+   "label": "Silicone pump tube",
+   "tris": 5312,
+   "ink_segments": 424,
+   "size_mm": [
+    27.6,
+    8.8,
+    54.8
+   ],
+   "explode_mm": 82.9,
+   "axis": "-Y",
+   "order": 5,
+   "group": "pump-head-2",
+   "materials": [
+    "abs-black",
+    "silicone"
+   ]
+  },
+  {
+   "id": "head-cap",
+   "label": "Pump head cap",
+   "tris": 3636,
+   "ink_segments": 388,
+   "size_mm": [
+    30.8,
+    9.8,
+    30.6
+   ],
+   "explode_mm": 108.9,
+   "axis": "-Y",
+   "order": 6,
+   "group": "pump-head-2",
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "tubing",
+   "label": "Silicone tubing",
+   "tris": 2912,
+   "ink_segments": 40,
+   "size_mm": [
+    538,
+    168.5,
+    245
+   ],
+   "explode_mm": 0,
+   "axis": "-Z",
+   "order": 1011,
+   "group": null,
+   "materials": [
+    "tube-blue",
+    "tube-lime"
+   ]
+  },
+  {
+   "id": "reservoir",
+   "label": "Liquid reservoir, 2.5 litre",
+   "tris": 1380,
+   "ink_segments": 194,
+   "size_mm": [
+    128,
+    128.4,
+    177
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 8,
+   "group": null,
+   "materials": [
+    "acrylic",
+    "dose",
+    "print-dark"
+   ]
+  },
+  {
+   "id": "reservoir-lid",
+   "label": "Reservoir lid",
+   "tris": 4760,
+   "ink_segments": 716,
+   "size_mm": [
+    85,
+    85,
+    21.4
+   ],
+   "explode_mm": 34,
+   "axis": "+Z",
+   "order": 7,
+   "group": null,
+   "materials": [
+    "acrylic",
+    "lid-orange",
+    "pump-white"
+   ]
+  },
+  {
+   "id": "reservoir-barb",
+   "label": "Reservoir connector and hard tube",
+   "tris": 1748,
+   "ink_segments": 304,
+   "size_mm": [
+    18,
+    17.9,
+    192
+   ],
+   "explode_mm": 92,
+   "axis": "+Z",
+   "order": 1014,
+   "group": null,
+   "materials": [
+    "acrylic",
+    "key-yellow"
+   ]
+  },
+  {
+   "id": "tube-holder",
+   "label": "Tube holder, 4 tubes",
+   "tris": 13784,
+   "ink_segments": 1912,
+   "size_mm": [
+    98,
+    60.4,
+    78
+   ],
+   "explode_mm": 40,
+   "axis": "-X",
+   "order": 1015,
+   "group": null,
+   "materials": [
+    "acrylic",
+    "pump-white"
+   ]
+  }
+ ],
+ "unique_tris": 59850,
+ "web": {
+  "kb": 554,
+  "solid_tris": 59850,
+  "outline_tris": 21374,
+  "ink_segments": 7067
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "machine": "SUNSUN JVP-102A wavemaker",
+ "how_to": "Measure the real part, change mm, set basis to measured. Then, from models/, run: tools/build.sh wavemaker-jvp102",
+ "dims": {
+  "body_l": {
+   "mm": 106,
+   "basis": "published",
+   "note": "WilTec manual: 106 x 83 x 83 mm without holder"
+  },
+  "collar_d": {
+   "mm": 83,
+   "basis": "published",
+   "note": "WilTec manual: 106 x 83 x 83 mm without holder. Its product page says 82 x 82"
+  },
+  "nozzle_d": {
+   "mm": 48.3,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes"
+  },
+  "nozzle_id": {
+   "mm": 43,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes"
+  },
+  "nozzle_face": {
+   "mm": 46,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes: nozzle face to front of collar"
+  },
+  "collar_w": {
+   "mm": 7.7,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes"
+  },
+  "ecc": {
+   "mm": 6,
+   "basis": "scaled-from-photo",
+   "note": "front view: nozzle axis sits 5 to 8 mm below the collar axis"
+  },
+  "rear_r1": {
+   "mm": 38.5,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes"
+  },
+  "rear_r2": {
+   "mm": 36,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes"
+  },
+  "rear_slots": {
+   "mm": 12,
+   "basis": "scaled-from-photo",
+   "note": "counted, each side"
+  },
+  "rear_slot_z0": {
+   "mm": 12,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes, behind collar front"
+  },
+  "rear_slot_z1": {
+   "mm": 42,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes, behind collar front"
+  },
+  "cone_slot_pitch": {
+   "mm": 9.5,
+   "basis": "scaled-from-photo",
+   "note": "degrees between front slots"
+  },
+  "cup_d": {
+   "mm": 54,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes"
+  },
+  "socket_d": {
+   "mm": 22.7,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes"
+  },
+  "peg_d": {
+   "mm": 5.3,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo, rings at known sizes"
+  },
+  "prop_r": {
+   "mm": 19,
+   "basis": "scaled-from-photo",
+   "note": "propeller tip, seen through the nozzle; two blades counted"
+  },
+  "rotor_l": {
+   "mm": 88,
+   "basis": "guess",
+   "note": "Must fit between the nozzle spokes and the rear wall. Proportions from the shop rotor photo"
+  },
+  "magnet_d": {
+   "mm": 18,
+   "basis": "scaled-from-photo",
+   "note": "shop rotor photo"
+  },
+  "magnet_l": {
+   "mm": 29,
+   "basis": "scaled-from-photo",
+   "note": "shop rotor photo"
+  },
+  "base_d": {
+   "mm": 58,
+   "basis": "guess",
+   "note": "magnet base, from its proportions in the shop photo"
+  }
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "machine": "Marine Sources RDC-250 (Nano 250) protein skimmer with Red Devil SP-1 pump",
+ "how_to": "Measure the real part, change mm, set basis to measured. Then, from models/, run: tools/build.sh skimmer-rdc250",
+ "open_question": "Retail listings call it an internal hang-on skimmer, the shop calls it rear-mounted. The model of the machine is the same either way; the reef scene shows it inside the tank. The hanging bracket is not visible in any photo and is not modelled.",
+ "dims": {
+  "height": {
+   "mm": 420,
+   "basis": "published",
+   "note": "Retail listings: 90/420 mm"
+  },
+  "lid_d": {
+   "mm": 76.4,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "cup_d": {
+   "mm": 72.3,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "cup_z0": {
+   "mm": 336.5,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "cup_z1": {
+   "mm": 415,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "flange_d": {
+   "mm": 75.4,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "neck_d": {
+   "mm": 31,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "neck_z1": {
+   "mm": 402,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "splash_d": {
+   "mm": 49.9,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "collar_d": {
+   "mm": 54.5,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "collar_z0": {
+   "mm": 300.6,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "collar_z1": {
+   "mm": 312,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "cone_top_d": {
+   "mm": 38.4,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "cone_bot_d": {
+   "mm": 91,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "plate_z": {
+   "mm": 71.2,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "plate_r": {
+   "mm": 50,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "inner_d": {
+   "mm": 47.6,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "inner_z1": {
+   "mm": 170,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "ring_z": {
+   "mm": 142.6,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "ring_d": {
+   "mm": 52.2,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "pipe_d": {
+   "mm": 19.9,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "pipe_x": {
+   "mm": 82,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "pipe_y": {
+   "mm": -9,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "pipe_z1": {
+   "mm": 369,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "tee_d": {
+   "mm": 25.4,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "tee_z0": {
+   "mm": 68,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "tee_z1": {
+   "mm": 130,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "side_z": {
+   "mm": 93.5,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "sil_x": {
+   "mm": 107.5,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "sil_d": {
+   "mm": 16.4,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "sil_z0": {
+   "mm": 314,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "box_w": {
+   "mm": 76,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "box_d": {
+   "mm": 62,
+   "basis": "guess",
+   "note": "depth is not visible"
+  },
+  "pump_z": {
+   "mm": 33,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "block_w": {
+   "mm": 50,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the SP-1 pump"
+  },
+  "block_h": {
+   "mm": 47.7,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the SP-1 pump"
+  },
+  "block_x0": {
+   "mm": -2,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "block_x1": {
+   "mm": 48.8,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "cap_x1": {
+   "mm": 58.5,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "stub_x": {
+   "mm": -11.6,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "stub_y": {
+   "mm": 4.4,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "inlet_x": {
+   "mm": -50,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the RDC-250, height taken as the published 420 mm"
+  },
+  "inlet_d": {
+   "mm": 19.9,
+   "basis": "scaled-from-photo",
+   "note": "camera fitted to the shop photo of the SP-1 pump"
+  },
+  "wheel_d": {
+   "mm": 40,
+   "basis": "scaled-from-photo",
+   "note": "shop rotor photo, set against the pump"
+  },
+  "pins_outer": {
+   "mm": 22,
+   "basis": "scaled-from-photo",
+   "note": "from the spacing of neighbouring pins in the shop photo"
+  },
+  "pin_l": {
+   "mm": 13,
+   "basis": "scaled-from-photo",
+   "note": "shop rotor photo"
+  },
+  "rotor_magnet_d": {
+   "mm": 17.5,
+   "basis": "scaled-from-photo",
+   "note": "shop rotor photo"
+  },
+  "rotor_magnet_l": {
+   "mm": 25,
+   "basis": "scaled-from-photo",
+   "note": "shop rotor photo"
+  },
+  "feet_h": {
+   "mm": 9.8,
+   "basis": "scaled-from-photo",
+   "note": "gap under the red block, filled by the base plate and suction cups"
+  }
+ }
+}

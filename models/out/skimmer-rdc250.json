@@ -1,0 +1,251 @@
+{
+ "assembly": "skimmer-rdc250",
+ "title": "Marine Sources RDC-250 protein skimmer",
+ "model": "RDC-250",
+ "camera": {
+  "turn": -22,
+  "tilt": 14
+ },
+ "size_mm": [
+  172.3,
+  100,
+  420.5
+ ],
+ "tris": 54720,
+ "ink_segments": 7106,
+ "parts": [
+  {
+   "id": "lid",
+   "label": "Cup lid",
+   "tris": 2816,
+   "ink_segments": 352,
+   "size_mm": [
+    76.4,
+    76.4,
+    9
+   ],
+   "explode_mm": 167,
+   "axis": "+Z",
+   "order": 0,
+   "group": null,
+   "materials": [
+    "pump-white"
+   ]
+  },
+  {
+   "id": "cup",
+   "label": "Collection cup",
+   "tris": 6980,
+   "ink_segments": 952,
+   "size_mm": [
+    75.4,
+    75.4,
+    106.8
+   ],
+   "explode_mm": 137.2,
+   "axis": "+Z",
+   "order": 1,
+   "group": null,
+   "materials": [
+    "acrylic",
+    "pump-white",
+    "red-devil"
+   ]
+  },
+  {
+   "id": "collar",
+   "label": "Collar and arm",
+   "tris": 1696,
+   "ink_segments": 322,
+   "size_mm": [
+    123.1,
+    54.5,
+    11.4
+   ],
+   "explode_mm": 107.2,
+   "axis": "+Z",
+   "order": 2,
+   "group": null,
+   "materials": [
+    "pump-white"
+   ]
+  },
+  {
+   "id": "body",
+   "label": "Reaction cone",
+   "tris": 5120,
+   "ink_segments": 640,
+   "size_mm": [
+    90.9,
+    90.9,
+    233.2
+   ],
+   "explode_mm": 77.2,
+   "axis": "+Z",
+   "order": 3,
+   "group": null,
+   "materials": [
+    "acrylic",
+    "pump-white"
+   ]
+  },
+  {
+   "id": "air-column",
+   "label": "Air pipe, silencer and hose",
+   "tris": 8612,
+   "ink_segments": 1126,
+   "size_mm": [
+    166.6,
+    69.9,
+    334.1
+   ],
+   "explode_mm": 96,
+   "axis": "+X",
+   "order": 1004,
+   "group": null,
+   "materials": [
+    "acrylic",
+    "pump-white",
+    "red-devil",
+    "silicone"
+   ]
+  },
+  {
+   "id": "base-plate",
+   "label": "Base plate",
+   "tris": 3296,
+   "ink_segments": 464,
+   "size_mm": [
+    100,
+    100,
+    9.6
+   ],
+   "explode_mm": 48,
+   "axis": "+Z",
+   "order": 4,
+   "group": null,
+   "materials": [
+    "pump-white"
+   ]
+  },
+  {
+   "id": "stand",
+   "label": "Stand",
+   "tris": 560,
+   "ink_segments": 72,
+   "size_mm": [
+    76,
+    62.9,
+    65.4
+   ],
+   "explode_mm": 175,
+   "axis": "-Y",
+   "order": 5,
+   "group": null,
+   "materials": [
+    "pump-white"
+   ]
+  },
+  {
+   "id": "venturi",
+   "label": "Venturi inlet",
+   "tris": 3072,
+   "ink_segments": 384,
+   "size_mm": [
+    28.4,
+    25.1,
+    36.5
+   ],
+   "explode_mm": 17.4,
+   "axis": "-X",
+   "order": 10,
+   "group": "pump-sp1",
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "volute",
+   "label": "Pump cover",
+   "tris": 5792,
+   "ink_segments": 808,
+   "size_mm": [
+    22.8,
+    46,
+    77
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 9,
+   "group": "pump-sp1",
+   "materials": [
+    "abs-black"
+   ]
+  },
+  {
+   "id": "needle-rotor",
+   "label": "Needle-wheel rotor",
+   "tris": 8980,
+   "ink_segments": 986,
+   "size_mm": [
+    77.8,
+    40,
+    40
+   ],
+   "explode_mm": 52.9,
+   "axis": "+X",
+   "order": 8,
+   "group": "pump-sp1",
+   "materials": [
+    "abs-black",
+    "ceramic",
+    "pump-white"
+   ]
+  },
+  {
+   "id": "pump-seal",
+   "label": "Pump cover seal",
+   "tris": 832,
+   "ink_segments": 0,
+   "size_mm": [
+    2.6,
+    43.4,
+    43.4
+   ],
+   "explode_mm": 117.3,
+   "axis": "+X",
+   "order": 7,
+   "group": "pump-sp1",
+   "materials": [
+    "silicone-red"
+   ]
+  },
+  {
+   "id": "pump-block",
+   "label": "SP-1 motor block",
+   "tris": 6964,
+   "ink_segments": 1000,
+   "size_mm": [
+    112,
+    59.4,
+    58.2
+   ],
+   "explode_mm": 133,
+   "axis": "+X",
+   "order": 6,
+   "group": "pump-sp1",
+   "materials": [
+    "abs-black",
+    "red-devil",
+    "rubber"
+   ]
+  }
+ ],
+ "unique_tris": 54720,
+ "web": {
+  "kb": 496,
+  "solid_tris": 54720,
+  "outline_tris": 21182,
+  "ink_segments": 7102
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "assembly": "canister-hw303b",
+ "complete": [],
+ "parts": {
+  "valve-block": {
+   "products": [
+    "original-sunsun-hw-302-402-303-403-304-404-3000-inlet-outlet-valve-spare-part",
+    "sunsun-filter-hw-404-304-303-302-602-602b-403-3000-tubing-sealing-rubber-ring"
+   ]
+  },
+  "primer": {
+   "products": [],
+   "note": "Part of the pump head"
+  },
+  "pump-head": {
+   "products": [
+    "marine-color-hw303b-aquarium-filter-pumphead-replacement-canister-filter-pump-motor-top-cover-assembly-with-shaft-seal-ring-original-spare-part-for-sunsun-hw-303b-filter-freshwater-and-marine-tanks"
+   ]
+  },
+  "uv-lamp": {
+   "products": [
+    "sunsun-9w-9-watt-uv-replacement-bulb-lamp-g23-2-pin-base-germicidal-ultraviolet",
+    "4-pcs-5w-7w-9w-11w-13w-uv-lamp-bulb-spare-hw-303b-304b-404b-jup-01-filter-cf500"
+   ]
+  },
+  "quartz-tube": {
+   "products": [
+    "original-spare-part-waterproof-tube-for-sunsun-hw-303b-hw-403b-303-403-uv-filter"
+   ]
+  },
+  "rotor": {
+   "products": [
+    "sunsun-hw303a-hw303b-hw403a-hw403b-canister-filter-original-impeller-rotor-shaft",
+    "sunsun-hw302-hw303-hw304-hw3000-canister-filter-original-impeller-rotor-shaft"
+   ]
+  },
+  "bush-top": {
+   "products": [],
+   "note": "Not in the shaft listing"
+  },
+  "shaft": {
+   "products": [
+    "ceramics-axis-axle-shaft-for-sunsun-hw302-402-hw303-403-hw304-404-hw3000-filter"
+   ]
+  },
+  "bush-bottom": {
+   "products": [],
+   "note": "Not in the shaft listing"
+  },
+  "cover-gasket": {
+   "products": [
+    "2-pcs-sunsun-hw-302-303-304-filter-spare-part-rotor-shaft-lid-rubber-gasket"
+   ]
+  },
+  "rotor-cover": {
+   "products": [
+    "sunsun-hw-302-303-304-filter-spare-part-rotor-shaft-lid-cover-for-the-impeller"
+   ]
+  },
+  "head-seal": {
+   "products": [
+    "sunsun-filter-hw-404-304-303-302-602-602b-403-3000-sealing-rubber-ring-gasket"
+   ]
+  },
+  "tray-lid": {
+   "products": [
+    "sunsun-hw-302-303-304-filter-spare-part-top-tray-lid-original-manufacturer-nib"
+   ]
+  },
+  "floss-pad": {
+   "products": [
+    "lots-of-2-filter-pads-sponge-sunsun-hw-302-303ab-304ab-402ab-403ab-404ab-505ab"
+   ],
+   "note": "Sold as a pair of pads"
+  },
+  "foam-pad": {
+   "products": [
+    "lots-of-2-filter-pads-sponge-sunsun-hw-302-303ab-304ab-402ab-403ab-404ab-505ab"
+   ],
+   "note": "Sold as a pair of pads"
+  },
+  "tray-1": {
+   "products": [
+    "sunsun-hw-302-303-304-filter-spare-part-tray-original-manufacturer-provide-nib"
+   ]
+  },
+  "tray-2": {
+   "products": [
+    "sunsun-hw-302-303-304-filter-spare-part-tray-original-manufacturer-provide-nib"
+   ]
+  },
+  "tray-3": {
+   "products": [
+    "sunsun-hw-302-303-304-filter-spare-part-tray-original-manufacturer-provide-nib"
+   ]
+  },
+  "latch-front": {
+   "products": [
+    "pressing-buckle-for-sunsun-canister-filter-hw-302-303-a-b-304-a-b-404-a-b-504a-b"
+   ]
+  },
+  "latch-right": {
+   "products": [
+    "pressing-buckle-for-sunsun-canister-filter-hw-302-303-a-b-304-a-b-404-a-b-504a-b"
+   ]
+  },
+  "latch-back": {
+   "products": [
+    "pressing-buckle-for-sunsun-canister-filter-hw-302-303-a-b-304-a-b-404-a-b-504a-b"
+   ]
+  },
+  "latch-left": {
+   "products": [
+    "pressing-buckle-for-sunsun-canister-filter-hw-302-303-a-b-304-a-b-404-a-b-504a-b"
+   ]
+  },
+  "bucket": {
+   "products": [],
+   "note": "Not sold separately"
+  }
+ },
+ "symptoms": [
+  {
+   "say": "It rattles or hums",
+   "parts": [
+    "shaft",
+    "rotor",
+    "rotor-cover"
+   ],
+   "because": "A worn shaft or rotor lets the magnet knock as it turns. A cracked or missing cover does the same.",
+   "source": [
+    {
+     "catalogue": "ceramics-axis-axle-shaft-for-sunsun-hw302-402-hw303-403-hw304-404-hw3000-filter"
+    },
+    {
+     "catalogue": "sunsun-hw303a-hw303b-hw403a-hw403b-canister-filter-original-impeller-rotor-shaft"
+    },
+    {
+     "catalogue": "sunsun-hw-302-303-304-filter-spare-part-rotor-shaft-lid-cover-for-the-impeller"
+    }
+   ]
+  },
+  {
+   "say": "It leaks at the lid",
+   "parts": [
+    "head-seal",
+    "latch-front",
+    "latch-right",
+    "latch-back",
+    "latch-left"
+   ],
+   "because": "A flattened or nicked sealing ring, or a buckle that no longer pulls the head down.",
+   "source": [
+    {
+     "catalogue": "sunsun-filter-hw-404-304-303-302-602-602b-403-3000-sealing-rubber-ring-gasket"
+    },
+    {
+     "catalogue": "pressing-buckle-for-sunsun-canister-filter-hw-302-303-a-b-304-a-b-404-a-b-504a-b"
+    }
+   ]
+  },
+  {
+   "say": "It leaks at the hoses",
+   "parts": [
+    "valve-block"
+   ],
+   "because": "A cracked valve, or a worn sealing ring where the hose joins it.",
+   "source": [
+    {
+     "catalogue": "original-sunsun-hw-302-402-303-403-304-404-3000-inlet-outlet-valve-spare-part"
+    },
+    {
+     "catalogue": "sunsun-filter-hw-404-304-303-302-602-602b-403-3000-tubing-sealing-rubber-ring"
+    }
+   ]
+  },
+  {
+   "say": "Weak flow, or none",
+   "parts": [
+    "floss-pad",
+    "foam-pad",
+    "rotor",
+    "shaft",
+    "pump-head"
+   ],
+   "because": "Clogged pads choke the flow. If the pads are clean, look at the rotor and shaft, then the pump head.",
+   "source": [
+    {
+     "catalogue": "lots-of-2-filter-pads-sponge-sunsun-hw-302-303ab-304ab-402ab-403ab-404ab-505ab"
+    },
+    {
+     "catalogue": "sunsun-hw303a-hw303b-hw403a-hw403b-canister-filter-original-impeller-rotor-shaft"
+    },
+    {
+     "catalogue": "ceramics-axis-axle-shaft-for-sunsun-hw302-402-hw303-403-hw304-404-hw3000-filter"
+    },
+    {
+     "catalogue": "marine-color-hw303b-aquarium-filter-pumphead-replacement-canister-filter-pump-motor-top-cover-assembly-with-shaft-seal-ring-original-spare-part-for-sunsun-hw-303b-filter-freshwater-and-marine-tanks"
+    }
+   ]
+  },
+  {
+   "say": "It keeps losing prime",
+   "parts": [
+    "cover-gasket",
+    "head-seal"
+   ],
+   "because": "A flattened gasket lets air in.",
+   "source": [
+    {
+     "catalogue": "2-pcs-sunsun-hw-302-303-304-filter-spare-part-rotor-shaft-lid-rubber-gasket"
+    },
+    {
+     "catalogue": "sunsun-filter-hw-404-304-303-302-602-602b-403-3000-sealing-rubber-ring-gasket"
+    }
+   ]
+  },
+  {
+   "say": "The UV light is off",
+   "parts": [
+    "uv-lamp",
+    "quartz-tube"
+   ],
+   "because": "The lamp has aged out, or a cracked sleeve has let water reach it.",
+   "source": [
+    {
+     "catalogue": "sunsun-9w-9-watt-uv-replacement-bulb-lamp-g23-2-pin-base-germicidal-ultraviolet"
+    },
+    {
+     "catalogue": "original-spare-part-waterproof-tube-for-sunsun-hw-303b-hw-403b-303-403-uv-filter"
+    }
+   ]
+  }
+ ],
+ "check_with_owner": [
+  "The live rotor pages say both \"fits A and B\" and \"A and B differ\". Which is true for the HW-303?",
+  "Are the two rubber bushes that hold the shaft sold anywhere? No listing mentions them."
+ ],
+ "safety": {
+  "say": "UV-C light burns skin and injures eyes within seconds. Unplug the machine before you open it, and never look at a lit lamp.",
+  "source": {
+   "url": "https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation",
+   "what": "FDA: risks of UVC exposure"
+  }
+ }
+}

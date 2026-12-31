@@ -1,0 +1,119 @@
+{
+ "assembly": "uv-h36",
+ "complete": [
+  "36w-uv-clarifier-ultraviolet-sterilizer-aquarium-350-gallons-3000l-pond-filter"
+ ],
+ "parts": {
+  "housing": {
+   "products": [],
+   "note": "Sold only as the complete clarifier"
+  },
+  "barb-in": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "barb-out": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "clamp-1": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "clamp-2": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "housing-seal": {
+   "products": [],
+   "note": "Not sold separately. Worth stocking"
+  },
+  "quartz-sleeve": {
+   "products": [
+    "3-pcs-jebo-36w-uv-lighting-spare-part-quartz-glass-tube"
+   ],
+   "note": "Sold in packs of three"
+  },
+  "uv-lamp": {
+   "products": [
+    "jebo-5w-9w-11w-18w-36w-uv-ultraviolet-sterilizer-spare-bulb-original-manufacture"
+   ],
+   "candidates": [
+    "2-pcs-36w-36-watt-uv-bulb-lamp-2g11-base-4-pin-for-jebao-jebo-sunsun-new-in-box"
+   ],
+   "note": "Lamp base not confirmed. Your own 36 W four-pin lamp names JEBO in its title, which points to 2G11; another retailer lists G23"
+  },
+  "end-cap": {
+   "products": [],
+   "note": "Not sold separately"
+  }
+ },
+ "symptoms": [
+  {
+   "say": "The water is still green",
+   "parts": [
+    "uv-lamp",
+    "quartz-sleeve"
+   ],
+   "because": "Lamps fade before they fail, and a clouded sleeve blocks the light.",
+   "source": [
+    {
+     "catalogue": "jebo-5w-9w-11w-18w-36w-uv-ultraviolet-sterilizer-spare-bulb-original-manufacture"
+    },
+    {
+     "catalogue": "3-pcs-jebo-36w-uv-lighting-spare-part-quartz-glass-tube"
+    },
+    {
+     "document": "JEBO UV-H manual, sections 2 and 4",
+     "what": "parts drawing; clean twice a year; replace the lamp after 8000 hours"
+    }
+   ]
+  },
+  {
+   "say": "The lamp does not light",
+   "parts": [
+    "uv-lamp",
+    "end-cap"
+   ],
+   "because": "Usually the lamp. If a new one stays dark, the holder in the cap is next.",
+   "source": [
+    {
+     "catalogue": "jebo-5w-9w-11w-18w-36w-uv-ultraviolet-sterilizer-spare-bulb-original-manufacture"
+    },
+    {
+     "reasoning": "Follows from how the part works. No source found yet, so have someone who repairs these confirm it."
+    }
+   ]
+  },
+  {
+   "say": "It leaks at the cap",
+   "parts": [
+    "housing-seal",
+    "quartz-sleeve"
+   ],
+   "because": "Water is held back by the ring between housing and sleeve holder.",
+   "source": [
+    {
+     "document": "JEBO UV-H manual, sections 2 and 4",
+     "what": "parts drawing; clean twice a year; replace the lamp after 8000 hours"
+    },
+    {
+     "reasoning": "Follows from how the part works. No source found yet, so have someone who repairs these confirm it."
+    }
+   ]
+  }
+ ],
+ "check_with_owner": [
+  "Is the 36 W clarifier you sell always the JEBO UV-H36 shown on the box? The listing names no model.",
+  "Does the UV-H36 lamp have a two-pin G23 or a four-pin 2G11 base?",
+  "UK report 2512-0235 (24 December 2025) rates a JEBO UV-H18 with a two-pin plug as a high risk of fire and electric shock. Which plug do your units ship with?"
+ ],
+ "safety": {
+  "say": "UV-C light burns skin and injures eyes within seconds. Unplug the machine before you open it, and never look at a lit lamp.",
+  "source": {
+   "url": "https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation",
+   "what": "FDA: risks of UVC exposure"
+  }
+ },
+ "complete_note": "Identified from the box in the product photo, which is printed JEBO UV-H36. The listing itself names no model"
+}

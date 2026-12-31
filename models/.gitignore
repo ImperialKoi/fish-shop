@@ -1,0 +1,4 @@
+node_modules/
+bench/dist/
+out/*.raw.glb
+out/check/

@@ -1,0 +1,121 @@
+{
+ "machine": "Marine Color MCD-3-M dosing pump with reservoir and tube holder",
+ "how_to": "Measure the real part, change mm, set basis to measured. Then, from models/, run: tools/build.sh dosing-mcd3",
+ "dims": {
+  "case_w": {
+   "mm": 220,
+   "basis": "published",
+   "note": "The shop's own listing: \"Body measures 220 x 140 x 60 mm\""
+  },
+  "case_h": {
+   "mm": 60,
+   "basis": "published",
+   "note": "The shop's own listing: \"Body measures 220 x 140 x 60 mm\""
+  },
+  "case_d": {
+   "mm": 140,
+   "basis": "published",
+   "note": "The shop's own listing: \"Body measures 220 x 140 x 60 mm\""
+  },
+  "panel_w": {
+   "mm": 209,
+   "basis": "scaled-from-photo",
+   "note": "photo of the panel squared up to a 220 x 60 mm frame; the display then measures 62.9 x 14.5 mm, the size of a standard 16 x 2 LCD window"
+  },
+  "panel_h": {
+   "mm": 50.7,
+   "basis": "scaled-from-photo",
+   "note": "photo of the panel squared up to a 220 x 60 mm frame; the display then measures 62.9 x 14.5 mm, the size of a standard 16 x 2 LCD window"
+  },
+  "head_1": {
+   "mm": 105.5,
+   "basis": "scaled-from-photo",
+   "note": "photo of the panel squared up to a 220 x 60 mm frame; the display then measures 62.9 x 14.5 mm, the size of a standard 16 x 2 LCD window"
+  },
+  "head_2": {
+   "mm": 148.8,
+   "basis": "scaled-from-photo",
+   "note": "photo of the panel squared up to a 220 x 60 mm frame; the display then measures 62.9 x 14.5 mm, the size of a standard 16 x 2 LCD window"
+  },
+  "head_3": {
+   "mm": 192.2,
+   "basis": "scaled-from-photo",
+   "note": "photo of the panel squared up to a 220 x 60 mm frame; the display then measures 62.9 x 14.5 mm, the size of a standard 16 x 2 LCD window"
+  },
+  "head_y": {
+   "mm": 31.5,
+   "basis": "scaled-from-photo",
+   "note": "photo of the panel squared up to a 220 x 60 mm frame; the display then measures 62.9 x 14.5 mm, the size of a standard 16 x 2 LCD window"
+  },
+  "plate_w": {
+   "mm": 38.6,
+   "basis": "scaled-from-photo",
+   "note": "photo of the panel squared up to a 220 x 60 mm frame; the display then measures 62.9 x 14.5 mm, the size of a standard 16 x 2 LCD window"
+  },
+  "cap_d": {
+   "mm": 27.5,
+   "basis": "scaled-from-photo",
+   "note": "shop photos of the loose heads"
+  },
+  "rollers": {
+   "mm": 3,
+   "basis": "scaled-from-photo",
+   "note": "three rollers seen through the centre hole"
+  },
+  "tube_od": {
+   "mm": 5,
+   "basis": "published",
+   "note": "shop listing: 3 mm inside, 5 mm outside"
+  },
+  "tube_id": {
+   "mm": 3,
+   "basis": "published",
+   "note": "shop listing"
+  },
+  "motor_d": {
+   "mm": 27.7,
+   "basis": "guess",
+   "note": "plain can motor, standard 27.7 mm size assumed"
+  },
+  "motor_l": {
+   "mm": 38,
+   "basis": "guess",
+   "note": "as above"
+  },
+  "box_w": {
+   "mm": 128,
+   "basis": "scaled-from-photo",
+   "note": "2.5 litre box: scale reads 2250 ml at 15 cm, so 122 mm inside plus 3 mm walls"
+  },
+  "box_h": {
+   "mm": 177,
+   "basis": "scaled-from-photo",
+   "note": "height 1.38 of the width"
+  },
+  "disc_d": {
+   "mm": 81,
+   "basis": "scaled-from-photo",
+   "note": "0.635 of the width"
+  },
+  "knob_d": {
+   "mm": 14,
+   "basis": "scaled-from-photo",
+   "note": "0.11 of the width"
+  },
+  "holder_w": {
+   "mm": 98,
+   "basis": "scaled-from-photo",
+   "note": "four-tube holder, from its 18 mm thumb screws"
+  },
+  "holder_long": {
+   "mm": 49,
+   "basis": "scaled-from-photo",
+   "note": "0.50 of the width"
+  },
+  "holder_short": {
+   "mm": 34,
+   "basis": "scaled-from-photo",
+   "note": "0.35 of the width"
+  }
+ }
+}

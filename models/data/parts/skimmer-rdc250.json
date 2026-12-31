@@ -1,0 +1,114 @@
+{
+ "assembly": "skimmer-rdc250",
+ "complete": [
+  "marine-sources-rdc-250-nano-250-hanging-on-protein-skimmer-250l-aquarium-nib"
+ ],
+ "parts": {
+  "lid": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "cup": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "collar": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "body": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "air-column": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "base-plate": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "stand": {
+   "products": [],
+   "note": "Not sold separately"
+  },
+  "venturi": {
+   "products": [
+    "red-devil-skimmer-pump-spare-part-ventru-tube"
+   ],
+   "note": "Listed for Red Devil pumps in two sizes, shaped with a waist. The SP-1 photo shows a straight inlet. Confirm it fits the SP-1"
+  },
+  "volute": {
+   "products": [],
+   "note": "Not linked yet. Listing says rotor only: \"It does not include the pump housing, impeller cover or skimmer body\". Its photo shows the whole pump"
+  },
+  "needle-rotor": {
+   "products": [
+    "red-devil-sp1-sp2-sp3-rotor-with-needle-wheel-protein-skimmer-use-more-bubble"
+   ]
+  },
+  "pump-seal": {
+   "products": [],
+   "note": "Not linked yet. Listing says rotor only: \"It does not include the pump housing, impeller cover or skimmer body\". Its photo shows the whole pump"
+  },
+  "pump-block": {
+   "products": [],
+   "note": "Not linked yet. Listing says rotor only: \"It does not include the pump housing, impeller cover or skimmer body\". Its photo shows the whole pump"
+  }
+ },
+ "symptoms": [
+  {
+   "say": "Little or no foam",
+   "parts": [
+    "venturi",
+    "needle-rotor"
+   ],
+   "because": "A blocked or cracked venturi draws less air, and a worn needle wheel chops it badly. A new skimmer also needs time to settle.",
+   "source": [
+    {
+     "catalogue": "red-devil-skimmer-pump-spare-part-ventru-tube"
+    },
+    {
+     "catalogue": "red-devil-sp1-sp2-sp3-rotor-with-needle-wheel-protein-skimmer-use-more-bubble"
+    },
+    {
+     "url": "https://reefbuilders.com/2014/01/20/6-reasons-poor-protein-skimmer-foam-production-skimmate",
+     "what": "new skimmers need a break-in period and may overflow with bubbles at first"
+    }
+   ]
+  },
+  {
+   "say": "The pump rattles or stalls",
+   "parts": [
+    "needle-rotor"
+   ],
+   "because": "A worn or swollen rotor.",
+   "source": [
+    {
+     "catalogue": "red-devil-sp1-sp2-sp3-rotor-with-needle-wheel-protein-skimmer-use-more-bubble"
+    }
+   ]
+  },
+  {
+   "say": "The pump will not start",
+   "parts": [
+    "needle-rotor",
+    "pump-block"
+   ],
+   "because": "Check the rotor first, then the motor.",
+   "source": [
+    {
+     "catalogue": "needle-wheel-rotor-pump-special-design-for-protein-skimmer-marine-source-sp1"
+    },
+    {
+     "reasoning": "Follows from how the part works. No source found yet, so have someone who repairs these confirm it."
+    }
+   ]
+  }
+ ],
+ "check_with_owner": [
+  "The SP1 listing at $49.99 shows a whole pump, but its text says \"One single needle wheel rotor... does not include the pump housing\". Which one does the customer receive?",
+  "Does the RDC-250 hang inside the tank or behind it? Your listing says rear-mounted, other shops say internal.",
+  "Does the venturi tube you sell fit the SP-1?"
+ ]
+}

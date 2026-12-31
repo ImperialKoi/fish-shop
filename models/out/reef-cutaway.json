@@ -1,0 +1,1309 @@
+{
+ "assembly": "reef-cutaway",
+ "title": "The whole system, cut open",
+ "camera": {
+  "turn": 24,
+  "tilt": 12
+ },
+ "size_mm": [
+  960,
+  506,
+  1658.9
+ ],
+ "tris": 185175,
+ "ink_segments": 23154,
+ "parts": [
+  {
+   "id": "cabinet",
+   "label": "Cabinet",
+   "tris": 1120,
+   "ink_segments": 520,
+   "size_mm": [
+    960,
+    470,
+    740
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1000,
+   "group": null,
+   "materials": [
+    "wood"
+   ],
+   "finish": "drawn",
+   "role": "scenery"
+  },
+  {
+   "id": "mat",
+   "label": "Levelling mat",
+   "tris": 140,
+   "ink_segments": 12,
+   "size_mm": [
+    914,
+    454,
+    8
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1001,
+   "group": null,
+   "materials": [
+    "abs-black"
+   ],
+   "finish": "drawn",
+   "role": "scenery"
+  },
+  {
+   "id": "sand",
+   "label": "Sand bed",
+   "tris": 2064,
+   "ink_segments": 259,
+   "size_mm": [
+    878,
+    418,
+    45.4
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1002,
+   "group": null,
+   "materials": [
+    "sand"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "rock",
+   "label": "Live rock",
+   "tris": 9918,
+   "ink_segments": 1166,
+   "size_mm": [
+    762.9,
+    264,
+    254.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1003,
+   "group": null,
+   "materials": [
+    "rock",
+    "rock-pink"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "table",
+   "label": "Table acropora",
+   "tris": 5060,
+   "ink_segments": 245,
+   "size_mm": [
+    184.6,
+    154.5,
+    66.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1004,
+   "group": null,
+   "materials": [
+    "acro-plum",
+    "acro-plum-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "stag-blue",
+   "label": "Staghorn acropora",
+   "tris": 3441,
+   "ink_segments": 0,
+   "size_mm": [
+    100.5,
+    108.2,
+    137.1
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1005,
+   "group": null,
+   "materials": [
+    "acro-blue",
+    "acro-blue-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "stag-green",
+   "label": "Green acropora",
+   "tris": 2970,
+   "ink_segments": 0,
+   "size_mm": [
+    66.6,
+    91.1,
+    95.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1006,
+   "group": null,
+   "materials": [
+    "acro-green",
+    "acro-green-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "plates",
+   "label": "Montipora plates",
+   "tris": 3468,
+   "ink_segments": 378,
+   "size_mm": [
+    124.3,
+    111.7,
+    80.4
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1007,
+   "group": null,
+   "materials": [
+    "monti",
+    "monti-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "plates-green",
+   "label": "Green montipora",
+   "tris": 3468,
+   "ink_segments": 378,
+   "size_mm": [
+    83.3,
+    86.9,
+    38.4
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1008,
+   "group": null,
+   "materials": [
+    "monti-green",
+    "monti-green-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "brain",
+   "label": "Brain coral",
+   "tris": 360,
+   "ink_segments": 810,
+   "size_mm": [
+    92,
+    90.6,
+    42.3
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1009,
+   "group": null,
+   "materials": [
+    "brain"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "zoas",
+   "label": "Zoanthids",
+   "tris": 2964,
+   "ink_segments": 494,
+   "size_mm": [
+    85.9,
+    90,
+    37.1
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1010,
+   "group": null,
+   "materials": [
+    "zoa-disc",
+    "zoa-eye",
+    "zoa-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "torch",
+   "label": "Torch coral",
+   "tris": 5088,
+   "ink_segments": 0,
+   "size_mm": [
+    90,
+    61.5,
+    74.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1011,
+   "group": null,
+   "materials": [
+    "torch",
+    "torch-stem",
+    "torch-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "anemone",
+   "label": "Bubble-tip anemone",
+   "tris": 3356,
+   "ink_segments": 0,
+   "size_mm": [
+    143.8,
+    145.8,
+    78.5
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1012,
+   "group": null,
+   "materials": [
+    "anemone",
+    "anemone-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "fan",
+   "label": "Sea fan",
+   "tris": 3586,
+   "ink_segments": 0,
+   "size_mm": [
+    114.1,
+    25.8,
+    167.5
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1013,
+   "group": null,
+   "materials": [
+    "fan"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "clam",
+   "label": "Giant clam",
+   "tris": 3542,
+   "ink_segments": 142,
+   "size_mm": [
+    70.7,
+    53.8,
+    45.5
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1014,
+   "group": null,
+   "materials": [
+    "clam-mantle",
+    "clam-shell",
+    "clam-spot"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "zoas-2",
+   "label": "Zoanthids",
+   "tris": 1248,
+   "ink_segments": 208,
+   "size_mm": [
+    47,
+    32.3,
+    44.9
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1015,
+   "group": null,
+   "materials": [
+    "zoa-disc",
+    "zoa-eye",
+    "zoa-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "stag-plum",
+   "label": "Plum acropora",
+   "tris": 2970,
+   "ink_segments": 0,
+   "size_mm": [
+    97.9,
+    63.5,
+    102.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1016,
+   "group": null,
+   "materials": [
+    "acro-plum",
+    "acro-plum-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "stag-blue-2",
+   "label": "Staghorn acropora",
+   "tris": 2970,
+   "ink_segments": 0,
+   "size_mm": [
+    72.2,
+    77.5,
+    81.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1017,
+   "group": null,
+   "materials": [
+    "acro-blue",
+    "acro-blue-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "shrooms",
+   "label": "Mushroom corals",
+   "tris": 1080,
+   "ink_segments": 60,
+   "size_mm": [
+    55.5,
+    61,
+    68.9
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1018,
+   "group": null,
+   "materials": [
+    "shroom",
+    "shroom-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "brain-2",
+   "label": "Red brain coral",
+   "tris": 360,
+   "ink_segments": 750,
+   "size_mm": [
+    67.1,
+    64.8,
+    48.8
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1019,
+   "group": null,
+   "materials": [
+    "brain-red"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "torch-2",
+   "label": "Torch coral",
+   "tris": 3816,
+   "ink_segments": 0,
+   "size_mm": [
+    75.1,
+    78.6,
+    49.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1020,
+   "group": null,
+   "materials": [
+    "torch",
+    "torch-stem",
+    "torch-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "table-2",
+   "label": "Green table acropora",
+   "tris": 2960,
+   "ink_segments": 188,
+   "size_mm": [
+    114.4,
+    95.6,
+    67.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1021,
+   "group": null,
+   "materials": [
+    "acro-green",
+    "acro-green-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "zoas-3",
+   "label": "Zoanthids",
+   "tris": 1872,
+   "ink_segments": 312,
+   "size_mm": [
+    57.8,
+    65.9,
+    15.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1022,
+   "group": null,
+   "materials": [
+    "zoa-disc",
+    "zoa-eye",
+    "zoa-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "leather",
+   "label": "Toadstool leather coral",
+   "tris": 3940,
+   "ink_segments": 40,
+   "size_mm": [
+    100.2,
+    100.9,
+    71.9
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1023,
+   "group": null,
+   "materials": [
+    "leather",
+    "leather-polyp"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "gorgonian",
+   "label": "Red gorgonian",
+   "tris": 3626,
+   "ink_segments": 0,
+   "size_mm": [
+    90.1,
+    27.8,
+    174.3
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1024,
+   "group": null,
+   "materials": [
+    "gorgon"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "nest",
+   "label": "Bird's nest coral",
+   "tris": 4383,
+   "ink_segments": 0,
+   "size_mm": [
+    73.6,
+    87.5,
+    94.3
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1025,
+   "group": null,
+   "materials": [
+    "nest",
+    "nest-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "stag-teal",
+   "label": "Green staghorn acropora",
+   "tris": 3441,
+   "ink_segments": 0,
+   "size_mm": [
+    120.2,
+    110.4,
+    155.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1026,
+   "group": null,
+   "materials": [
+    "acro-green",
+    "acro-green-tip"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "torch-gold",
+   "label": "Gold torch coral",
+   "tris": 3816,
+   "ink_segments": 0,
+   "size_mm": [
+    77.5,
+    68.4,
+    69.4
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1027,
+   "group": null,
+   "materials": [
+    "torch-gold",
+    "torch-gold-tip",
+    "torch-stem"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "bubble",
+   "label": "Bubble coral",
+   "tris": 4696,
+   "ink_segments": 0,
+   "size_mm": [
+    58,
+    43.4,
+    48.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1028,
+   "group": null,
+   "materials": [
+    "bubble",
+    "bubble-base"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "chalice",
+   "label": "Chalice coral",
+   "tris": 1080,
+   "ink_segments": 84,
+   "size_mm": [
+    84.7,
+    50,
+    79.1
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1029,
+   "group": null,
+   "materials": [
+    "chalice",
+    "chalice-eye",
+    "chalice-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "chalice-2",
+   "label": "Chalice coral",
+   "tris": 960,
+   "ink_segments": 87,
+   "size_mm": [
+    77.2,
+    21.7,
+    66.8
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1030,
+   "group": null,
+   "materials": [
+    "chalice",
+    "chalice-eye",
+    "chalice-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "zoas-4",
+   "label": "Zoanthids",
+   "tris": 2496,
+   "ink_segments": 416,
+   "size_mm": [
+    65.7,
+    25.6,
+    76
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1031,
+   "group": null,
+   "materials": [
+    "zoa-disc",
+    "zoa-eye",
+    "zoa-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "shrooms-2",
+   "label": "Mushroom corals",
+   "tris": 1260,
+   "ink_segments": 70,
+   "size_mm": [
+    69.2,
+    63.2,
+    30.2
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1032,
+   "group": null,
+   "materials": [
+    "chalice",
+    "chalice-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "plates-2",
+   "label": "Montipora plates",
+   "tris": 3468,
+   "ink_segments": 378,
+   "size_mm": [
+    94.4,
+    79.7,
+    50.2
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1033,
+   "group": null,
+   "materials": [
+    "monti",
+    "monti-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "plates-3",
+   "label": "Green montipora",
+   "tris": 3468,
+   "ink_segments": 378,
+   "size_mm": [
+    74.9,
+    58.8,
+    53.3
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1034,
+   "group": null,
+   "materials": [
+    "monti-green",
+    "monti-green-rim"
+   ],
+   "role": "life"
+  },
+  {
+   "id": "clown-1",
+   "label": "Clownfish",
+   "tris": 1600,
+   "ink_segments": 514,
+   "size_mm": [
+    60.2,
+    35.4,
+    31.9
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1035,
+   "group": null,
+   "materials": [
+    "clown",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "clown-2",
+   "label": "Clownfish",
+   "tris": 1600,
+   "ink_segments": 514,
+   "size_mm": [
+    53.7,
+    21.7,
+    27.1
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1036,
+   "group": null,
+   "materials": [
+    "clown",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "tang",
+   "label": "Yellow tang",
+   "tris": 1556,
+   "ink_segments": 272,
+   "size_mm": [
+    128.9,
+    30,
+    91.5
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1037,
+   "group": null,
+   "materials": [
+    "fish-black",
+    "fish-white",
+    "tang"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "regal",
+   "label": "Regal tang",
+   "tris": 2916,
+   "ink_segments": 260,
+   "size_mm": [
+    118,
+    17.5,
+    51.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1038,
+   "group": null,
+   "materials": [
+    "fish-black",
+    "fish-white",
+    "regal",
+    "regal-dark",
+    "tang"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "gramma",
+   "label": "Royal gramma",
+   "tris": 904,
+   "ink_segments": 197,
+   "size_mm": [
+    53.7,
+    16.9,
+    23.9
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1039,
+   "group": null,
+   "materials": [
+    "fish-black",
+    "fish-white",
+    "gramma",
+    "tang"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "chromis-1",
+   "label": "Green chromis",
+   "tris": 616,
+   "ink_segments": 113,
+   "size_mm": [
+    48.4,
+    8.9,
+    21.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1040,
+   "group": null,
+   "materials": [
+    "chromis",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "chromis-2",
+   "label": "Green chromis",
+   "tris": 616,
+   "ink_segments": 113,
+   "size_mm": [
+    47.5,
+    13.3,
+    21.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1041,
+   "group": null,
+   "materials": [
+    "chromis",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "chromis-3",
+   "label": "Green chromis",
+   "tris": 616,
+   "ink_segments": 113,
+   "size_mm": [
+    48.7,
+    6.2,
+    21.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1042,
+   "group": null,
+   "materials": [
+    "chromis",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "chromis-4",
+   "label": "Green chromis",
+   "tris": 616,
+   "ink_segments": 113,
+   "size_mm": [
+    47.9,
+    11.8,
+    21.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1043,
+   "group": null,
+   "materials": [
+    "chromis",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "chromis-5",
+   "label": "Green chromis",
+   "tris": 616,
+   "ink_segments": 113,
+   "size_mm": [
+    48.6,
+    7.4,
+    21.6
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1044,
+   "group": null,
+   "materials": [
+    "chromis",
+    "fish-black",
+    "fish-white"
+   ],
+   "role": "fish"
+  },
+  {
+   "id": "light",
+   "label": "Metal halide pendant",
+   "tris": 1196,
+   "ink_segments": 160,
+   "size_mm": [
+    330,
+    215,
+    250.9
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1045,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "ceramic",
+    "halide",
+    "reflector",
+    "rubber",
+    "steel"
+   ],
+   "category": "lighting",
+   "role": "machine"
+  },
+  {
+   "id": "heater",
+   "label": "Titanium heater",
+   "tris": 1444,
+   "ink_segments": 244,
+   "size_mm": [
+    35.5,
+    93.4,
+    341
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1046,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "reflector",
+    "rubber"
+   ],
+   "category": "heating",
+   "anchor": [
+    -404,
+    176,
+    938
+   ],
+   "role": "machine"
+  },
+  {
+   "id": "ph-controller",
+   "label": "pH controller",
+   "tris": 1146,
+   "ink_segments": 110,
+   "size_mm": [
+    119,
+    84,
+    330.3
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1047,
+   "group": null,
+   "materials": [
+    "abs-grey",
+    "abs-light",
+    "button-blue",
+    "lcd",
+    "print-white",
+    "rubber"
+   ],
+   "category": "water-controllers",
+   "role": "machine",
+   "anchor": [
+    134,
+    189,
+    600
+   ]
+  },
+  {
+   "id": "feeder",
+   "label": "Automatic feeder",
+   "tris": 568,
+   "ink_segments": 96,
+   "size_mm": [
+    66,
+    77,
+    122.5
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1048,
+   "group": null,
+   "materials": [
+    "abs-grey",
+    "abs-light",
+    "lcd"
+   ],
+   "category": "feeders",
+   "role": "machine"
+  },
+  {
+   "id": "float-valve",
+   "label": "Float valve",
+   "tris": 372,
+   "ink_segments": 76,
+   "size_mm": [
+    59.9,
+    29.9,
+    106
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1049,
+   "group": null,
+   "materials": [
+    "acrylic",
+    "print-white",
+    "steel"
+   ],
+   "category": "water-controllers",
+   "role": "machine"
+  },
+  {
+   "id": "canister-hw303b",
+   "label": "Canister filter",
+   "tris": 15494,
+   "ink_segments": 3193,
+   "size_mm": [
+    259.2,
+    292.8,
+    429.9
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1050,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "abs-grey",
+    "abs-white",
+    "button-blue",
+    "quartz",
+    "rubber",
+    "slot",
+    "steel",
+    "uv-glow"
+   ],
+   "opens": "canister-hw303b",
+   "category": "filtration",
+   "role": "machine"
+  },
+  {
+   "id": "uv-h36",
+   "label": "UV clarifier",
+   "tris": 7660,
+   "ink_segments": 2964,
+   "size_mm": [
+    640.3,
+    174,
+    96.8
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1051,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "barb-blue",
+    "rubber"
+   ],
+   "opens": "uv-h36",
+   "anchor": [
+    -178,
+    175,
+    612
+   ],
+   "category": "uv-sterilizers",
+   "role": "machine"
+  },
+  {
+   "id": "skimmer-rdc250",
+   "label": "Protein skimmer",
+   "tris": 8120,
+   "ink_segments": 2778,
+   "size_mm": [
+    172.4,
+    99.7,
+    420.1
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1052,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "acrylic",
+    "pump-white",
+    "red-devil",
+    "rubber",
+    "silicone"
+   ],
+   "opens": "skimmer-rdc250",
+   "category": "protein-skimmers",
+   "role": "machine"
+  },
+  {
+   "id": "wavemaker-jvp102",
+   "label": "Wavemaker",
+   "tris": 5678,
+   "ink_segments": 950,
+   "size_mm": [
+    184.5,
+    83,
+    132.7
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1053,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "ferrite",
+    "pump-white",
+    "rubber",
+    "silicone",
+    "slot",
+    "steel"
+   ],
+   "opens": "wavemaker-jvp102",
+   "category": "pumps-wavemakers",
+   "role": "machine"
+  },
+  {
+   "id": "dosing-mcd3",
+   "label": "Dosing station",
+   "tris": 21714,
+   "ink_segments": 2496,
+   "size_mm": [
+    301,
+    462.7,
+    1227
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1054,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "acrylic",
+    "dose",
+    "key-green",
+    "key-yellow",
+    "lcd",
+    "lid-orange",
+    "panel-cyan",
+    "print-dark",
+    "print-white",
+    "pump-white",
+    "rubber",
+    "silicone",
+    "slot",
+    "tube-blue",
+    "tube-lime"
+   ],
+   "opens": "dosing-mcd3",
+   "anchor": [
+    256,
+    -152,
+    448
+   ],
+   "category": "dosing-pumps",
+   "role": "machine"
+  },
+  {
+   "id": "hoses",
+   "label": "Hose",
+   "tris": 2940,
+   "ink_segments": 0,
+   "size_mm": [
+    475.2,
+    375.7,
+    783.8
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1055,
+   "group": null,
+   "materials": [
+    "hose-green"
+   ],
+   "category": "plumbing",
+   "anchor": [
+    -239,
+    -98,
+    548
+   ],
+   "role": "machine"
+  },
+  {
+   "id": "inlet-outlet",
+   "label": "Inlet tube and spray bar",
+   "tris": 1534,
+   "ink_segments": 262,
+   "size_mm": [
+    535,
+    74.6,
+    448
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1056,
+   "group": null,
+   "materials": [
+    "abs-black",
+    "print-white"
+   ],
+   "category": "plumbing",
+   "anchor": [
+    24,
+    224,
+    1288
+   ],
+   "role": "machine"
+  },
+  {
+   "id": "tank",
+   "label": "Glass tank",
+   "tris": 36,
+   "ink_segments": 32,
+   "size_mm": [
+    900,
+    440,
+    500
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1057,
+   "group": null,
+   "materials": [
+    "tank-glass"
+   ],
+   "role": "scenery"
+  },
+  {
+   "id": "water",
+   "label": "Water",
+   "tris": 1162,
+   "ink_segments": 96,
+   "size_mm": [
+    878.5,
+    418.5,
+    451.1
+   ],
+   "explode_mm": 0,
+   "axis": "+Z",
+   "order": 1058,
+   "group": null,
+   "materials": [
+    "water",
+    "water-top"
+   ],
+   "role": "scenery"
+  }
+ ],
+ "unique_tris": 185175,
+ "web": {
+  "kb": 3266,
+  "solid_tris": 185171,
+  "outline_tris": 149543,
+  "ink_segments": 23144
+ }
+}

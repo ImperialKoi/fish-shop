@@ -1,0 +1,122 @@
+{
+ "machine": "JEBO UV-H36 inline UV clarifier, 36 W",
+ "how_to": "Measure the real part, change mm, set basis to measured. Then, from models/, run: tools/build.sh uv-h36",
+ "open_question": "Sources disagree on the lamp base for this model: some list 2G11 four-pin, a New Zealand retailer lists G23 two-pin. The model shows 2G11. Please check a real unit before any page claims a fit.",
+ "dims": {
+  "total_l": {
+   "mm": 470,
+   "basis": "published",
+   "note": "Retail listings: 47 x 13 x 9.5 cm. An older catalogue says 460 mm"
+  },
+  "foot_w": {
+   "mm": 95,
+   "basis": "published",
+   "note": "Retail listings: 47 x 13 x 9.5 cm"
+  },
+  "tube_d": {
+   "mm": 62,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long)"
+  },
+  "cap_d": {
+   "mm": 84,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long)"
+  },
+  "tail_port": {
+   "mm": 27,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long), from the closed end"
+  },
+  "head_port": {
+   "mm": 403,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long), from the closed end"
+  },
+  "collar_d": {
+   "mm": 39,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long)"
+  },
+  "collar_h": {
+   "mm": 52,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long), height above the tube axis"
+  },
+  "tip_h": {
+   "mm": 124,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long), height above the tube axis"
+  },
+  "barb_1": {
+   "mm": 26,
+   "basis": "product-photo-annotation",
+   "note": "barb steps printed 16/20/26 mm"
+  },
+  "barb_2": {
+   "mm": 20,
+   "basis": "product-photo-annotation",
+   "note": "barb steps printed 16/20/26 mm"
+  },
+  "barb_3": {
+   "mm": 16,
+   "basis": "product-photo-annotation",
+   "note": "barb steps printed 16/20/26 mm"
+  },
+  "clamp_1": {
+   "mm": 58,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long)"
+  },
+  "clamp_2": {
+   "mm": 420,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long)"
+  },
+  "clamp_w": {
+   "mm": 23,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long)"
+  },
+  "axis_h": {
+   "mm": 50,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long), tube axis above the mounting face"
+  },
+  "ring_s": {
+   "mm": 369,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long), raised ring on the tube"
+  },
+  "ring_d": {
+   "mm": 68,
+   "basis": "scaled-from-photo",
+   "note": "solved by fitting a camera to a dimensioned photo of a real UV-H36 (470 mm long)"
+  },
+  "grips": {
+   "mm": 12,
+   "basis": "scaled-from-photo",
+   "note": "pads on the cap repeat every 30 degrees"
+  },
+  "quartz_flange_d": {
+   "mm": 66,
+   "basis": "scaled-from-photo",
+   "note": "shop photo of the sleeve: glass 0.52 of the flange, holder 0.82 of the flange. Flange taken to seat inside the 84 mm cap"
+  },
+  "quartz_l": {
+   "mm": 400,
+   "basis": "guess",
+   "note": "Must hold the 411 mm lamp minus its base"
+  },
+  "lamp_l": {
+   "mm": 411,
+   "basis": "published",
+   "note": "Two retailers list the 36 W lamp at 41.1 and 41.5 cm; Philips gives 411 mm for a PL-L 36 W"
+  },
+  "lamp_tube_d": {
+   "mm": 17,
+   "basis": "product-photo-annotation",
+   "note": "lamp printed ZW36D17Y-H410"
+  }
+ }
+}
