@@ -14,7 +14,7 @@ import { href, isLang, LANGS, pick, words } from '@/lib/words';
 export const revalidate = 600;
 type P = { params: Promise<{ lang: string; id: string }> };
 export const generateStaticParams = () => LANGS.flatMap(lang => Object.keys(MACHINES).map(id => ({ lang, id })));
-export async function generateMetadata({ params }: P): Promise<Metadata> { const { lang, id } = await params, m = MACHINES[id]; if (!isLang(lang) || !m) return {}; return { title: tongue[m.title][LANGS.indexOf(lang)], description: words(lang)('manualIntro'), alternates: alternates(lang, `/manual/${id}`), openGraph: { images: [pics[id].src] } }; }
+export async function generateMetadata({ params }: P): Promise<Metadata> { const { lang, id } = await params, m = MACHINES[id]; if (!isLang(lang) || !m) return {}; return { title: tongue[m.title][LANGS.indexOf(lang)], description: words(lang)('manualIntro'), alternates: alternates(lang, `/manual/${id}`), openGraph: { images: ['/share.png'] } }; }
 export default async function Page({ params }: P) {
   const { lang, id } = await params, m = MACHINES[id]; if (!isLang(lang) || !m) notFound();
   const t = words(lang), i = LANGS.indexOf(lang), say = (s: string) => tongue[s]?.[i] ?? s, book = await priceBook(), groups: PartRow[] = [];

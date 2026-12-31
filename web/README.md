@@ -19,10 +19,10 @@ Open http://127.0.0.1:4310. This is a **preview**: prices and stock are real and
 | Do this | Command |
 |---|---|
 | Test everything, against a stand-in shop | `npm test` |
-| One part of the tests | `npm test addresses`, `npm test shop` or `npm test preview` |
+| One part of the tests | `npm test addresses`, `shop`, `opening` or `preview` |
 | Time every frame of the opening | `npm run smooth` (server must be running) |
 | Pictures of any page | `npm run look out.jpg "/shop 390x844@2 0,900" "/ 1440x900 1.1h"` |
-| After changing a model or the opening view | `npm run stills` |
+| After changing a model or the opening view | In `models/`: `node tools/pack-stage.mjs`. Then here: `npm run stills` |
 | New or changed products in the shop | `npm run catalogue`, then read the lines it marks CHECK |
 
 ## Going live
@@ -45,7 +45,7 @@ To go back, point the domain at the old shop again. Carts survive in both direct
 
 - `lib/live.ts` is the only file that talks to the old shop. When the database can be reached, rewrite its functions and nothing else changes. It keeps the last good price list in `.cache/`, in case the shop hiccups.
 - `next.config.ts` decides which addresses go through to the old shop. Orders do so only with `CHECKOUT=on`. Feeds, `llms.txt` and similar files always do.
-- `components/landing/rig.ts` turns the scroll position into a camera, a waterline and a filter coming apart. `Show.tsx` holds the words. The page works without either.
+- `components/landing/rig.ts` turns the scroll position into a camera, a waterline and a filter coming apart. `Show.tsx` holds the words, and the pen that draws the empty tank while the scene loads. The pen lines come from `models/tools/pack-stage.mjs`, seen from `OPENING` in `models/bench/src/stage.js`, so they always match the scene. The page works without any of this.
 - `components/manual/` is the interactive machine page.
 - `lib/words.ts` has every word of the interface in four languages. `content/manual.tsv` has the machine parts and faults.
 - `content/products*.json` holds product text, options and photos, read from the shop's own pages. `names.txt` and `types.tsv` give the short names. **No prices or stock in any of them.**

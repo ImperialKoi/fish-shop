@@ -2,7 +2,8 @@
 import fs from 'node:fs'; import http from 'node:http'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 const web = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), snap = JSON.parse(fs.readFileSync(path.join(web, '../data/catalogue-2026-12-30.json'))).products, items = JSON.parse(fs.readFileSync(path.join(web, 'content/products.json'))), by = new Map(snap.map(p => [p.slug, p]));
 const P = items.map(p => ({ ...p, usd: parseFloat(String(by.get(p.slug)?.price_usd ?? 9.99).replace(/[^\d.]/g, '')) || 9.99 })), RATE = { USD: ['$', 1], GBP: ['£', .8], EUR: ['€', .92], CAD: ['CA$', 1.4], AUD: ['A$', 1.5], JPY: ['¥', 150] }, esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAEklEQVR42mNkYPhfz4AHMI4sBQBcVwn5hF7nAAAAAElFTkSuQmCC', 'base64');
+// product photos are plain white here, so a test can see whether they melt into the page
+const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAD0lEQVQImWP4jwMwDC0JALoev0GybL49AAAAAElFTkSuQmCC', 'base64');
 export function mock(port) {
   const log = [], srv = http.createServer(async (q, r) => {
     const u = new URL(q.url, 'http://x'), cur = RATE[q.headers.cookie?.match(/currency=(\w+)/)?.[1]] ?? RATE.USD, money = n => cur[0] + (cur[0] === '¥' ? Math.round(n * cur[1]).toLocaleString('en') : (n * cur[1]).toFixed(2)), price = (p, v) => p.usd + (v ? p.variants.findIndex(x => x.id === v) : 0), send = (c, b, t = 'text/html; charset=utf-8') => { r.writeHead(c, { 'content-type': t }); r.end(typeof b === 'string' || Buffer.isBuffer(b) ? b : JSON.stringify(b)); }, json = (b, c = 200) => send(c, b, 'application/json'), at = u.pathname.replace(/^\/(fr|es|ru)(?=\/|$)/, '') || '/';

@@ -21,7 +21,7 @@ Read before working: [DESIGN.md](DESIGN.md) (look, motion, 3D style), [TASKS.md]
 6. Search, product pages, cart and checkout must work fully without 3D or WebGL.
 7. Mains-powered and UV products need care: UV-C harms eyes and skin. Keep safety text next to lamps.
 8. Never put the owner's personal details in code, docs or requests to outside services. The live shop shows a personal email address: contact goes through the form instead.
-9. **The landing page has no controls.** No sliders, tabs, sidebars or panels. Everything on it happens by scrolling. Other pages may have them.
+9. **The landing page has no controls.** No sliders, tabs, sidebars or panels. Everything on it happens by scrolling. Other pages may have them. No loading bars or spinners either, and **the tank is never shown as a picture while it loads**: a pen draws it (the owner asked for this).
 10. **A preview must not be able to order.** Order addresses are connected only with `CHECKOUT=on`. Test payment against `web/scripts/mock-shop.mjs`, never the live shop.
 
 ## Stack
@@ -54,6 +54,8 @@ From `models/`:
 ## Working on this machine
 
 8 GB M1. Run Blender only through `models/tools/blender.sh` and pictures only through `models/bench/shot.mjs`; both queue themselves two at a time. Split slow work into independent parts, run them together, and keep each script to about a minute.
+
+Check the landing page while it is still loading, not only afterwards, and on big screens as well as phones. Both were missed once.
 
 Judge models and pages by looking at them, not by triangle counts or a clean exit. Compare models against the product photo every time. `npm run look` photographs any page at any size.
 

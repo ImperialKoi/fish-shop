@@ -14,7 +14,7 @@
    - Orange reservoir lid: listed as 7 cm, but the 2.5 litre photo scales to about 8 cm.
    - Dosing pump heads: listed for "MC-03-M". Is that the MCD-3-M?
 7. **Are the two rubber bushes that hold the ceramic shaft sold anywhere?** No listing mentions them.
-8. **Native readers for Russian, French and Spanish.** I wrote the interface in all three. Product texts come from your shop's own translations. For Russian, also check the headline typeface.
+8. **Native readers for Russian, French and Spanish.** I wrote the interface in all three. Product texts come from your shop's own translations.
 9. **Your real bestsellers.** I picked five machines by how many of their parts you list. Sales figures may say otherwise.
 10. **Ten minutes with a ruler.** See *Measure these first* below.
 

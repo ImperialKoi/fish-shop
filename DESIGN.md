@@ -25,7 +25,7 @@ Three plates, each smaller than the last. Every plate has the same layout: a hea
 
 **There are no controls.** No sliders, tabs, sidebars or knobs. The scroll bar is the only one, and it moves the drawing, never the page.
 
-1. **It opens as an ink drawing.** Colour runs down it from the top, the fish start to swim.
+1. **A pen draws the empty tank** the moment the page opens. The reef is then inked in from the sand up, colour runs down it, and the fish start to swim. The visitor never sees a picture of the tank being swapped for the real one.
 2. **The lamp comes down and the light goes blue**, behind a waterline that slides down the screen. The view moves in until the glowing reef fills it.
 3. **Down into the cabinet.** Paper returns from below the tank, and the cabinet is drawn as you reach it.
 4. **The filter comes apart in your hand.** Each part lifts off the machine and then travels up with the page, at exactly the speed you scroll. Its name and live price travel with it.
@@ -60,7 +60,7 @@ Visitors who ask their device for less motion, or cannot run 3D, get the same st
 | Model numbers, prices, specs, labels | **Martian Mono**, 75% width | Slashed zero, so `HW-302` is never misread. The current site's old-style digits made model numbers hard to read |
 | Everything you read | **Golos Text** | Clear at small sizes |
 
-All three support Russian, which your store needs. Old Standard's "ф" has an old-fashioned form, so ask a native reader. If it reads oddly, use STIX Two Text for Russian headlines.
+All three support Russian, which your store needs. **Russian headlines use STIX Two Text instead of Old Standard**, whose "ф" has an ornate old form, and that letter stands in the very word for reef (риф).
 
 **A model number is never set in the serif.**
 
@@ -112,6 +112,17 @@ I chose by catalogue coverage because I do not have your sales figures. If your 
 - **Label matcher.** Type `HW302` and see every listing that names it. It never says "fits", because only the listing and the owner can.
 - **Lights-out.** The last link in the footer. A waterline slides down the page and the lights go out behind it. The choice is remembered.
 
+## Big screens
+
+Text and gaps grow together. Every gap on the home page is tied to the size of the text or the height of the screen, never to a fixed number of pixels.
+
+- **Wide screens use the sides.** The headline stands alone on top, the drawing fills the middle, and the small text and its button sit in the empty space on the left. Nothing is stacked between headline and drawing.
+- **Headlines always fit one line** from tablet size up, in every language: the size is worked out from the number of letters.
+- **Labels keep their distance.** On the home page the small pump parts sit further apart than in the manual, so each name has its own room.
+- The home page uses more width than the working pages. Header, small text, label finder and contents list share one left edge.
+
+`npm test opening` in `web/` measures all of this on twenty combinations of screen and language.
+
 ## Lists, not cards
 
 The shop is a parts list: small photo, plain name, model numbers in mono, price, one button. The photos come from many sources and do not match, so they stay small there and large only on the product page.
@@ -129,7 +140,7 @@ The shop is a parts list: small photo, plain name, model numbers in mono, price,
 
 ## Phones and slow connections
 
-- A still picture shows first, taken from the same camera, so the 3D appears in place without a jump.
+- **The tank is never shown as a picture while it loads.** The pen lines are part of the page itself (1.3 KB), so they start at once. The live drawing takes over on exactly the same lines. On a slow connection the visitor watches an empty tank with a few rising bubbles, never a loading bar.
 - 3D loads after the text and the first picture. No 3D on product lists, product pages, search, cart or checkout.
 - On a phone the drawing is cropped, not shrunk: the view swims along the reef instead of fitting all of it in.
 - If a device falls behind, the drawing gets a little softer. It never gets slower on purpose.

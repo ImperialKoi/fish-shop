@@ -26,7 +26,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
   const shaft = bySlug(SHAFT)!, sr = rowOf(shaft, lang, book), fits = shaft.variants.find(v => /hw303/i.test(v.label));
   return (
     <>
-      <Show w={pick(lang, 'h1', 'lede', 'find', 'blue', 'h2', 'filterIs', 'h3', 'shaftIs', 'from', 'add', 'added', 'parts')} labels={labels} files={{ reef: f['stage-reef.glb'], filter: f['stage-filter.glb'] }} stills={{ ink: pics['reef-ink'], reef: pics.reef, night: pics.night, filter: pics.filter, shaft: pics.shaft }}
+      <Show w={pick(lang, 'h1', 'lede', 'find', 'blue', 'h2', 'filterIs', 'h3', 'shaftIs', 'from', 'add', 'added', 'parts')} labels={labels} files={{ reef: f['stage-reef.glb'], filter: f['stage-filter.glb'] }} stills={{ reef: pics.reef, night: pics.night, filter: pics.filter, shaft: pics.shaft }}
         shaft={{ slug: shaft.slug, href: href(lang, `/products/${shaft.slug}`), id: shaft.id, variant: fits?.id ?? null, price: sr.price, from: sr.from }} />
       <Finder lang={lang} w={pick(lang, 'h4', 'typeModel', 'forExample', 'naming', 'noModel', 'writeUs', 'allOf', 'from', 'add', 'addShort', 'added', 'choose', 'shop')} />
       <section className="contents" aria-labelledby="all">

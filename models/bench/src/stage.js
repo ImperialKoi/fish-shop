@@ -6,15 +6,18 @@ import { MeshoptDecoder } from 'meshoptimizer/decoder';
 
 const C = h => new THREE.Color().setStyle(h, THREE.LinearSRGBColorSpace);
 export const env = {
-  uTime: { value: 0 }, uCaustic: { value: null }, uSway: { value: 1 }, uNight: { value: 0 }, uSplit: { value: 1e9 }, uFlood: { value: -9 }, uFloor: { value: -9 }, uLamp: { value: 0 }, uFocal: { value: 1 }, uDpr: { value: 1 }, uRes: { value: new THREE.Vector2(1, 1) },
+  uTime: { value: 0 }, uCaustic: { value: null }, uSway: { value: 1 }, uNight: { value: 0 }, uSplit: { value: 1e9 }, uFlood: { value: -9 }, uFloor: { value: -9 }, uSketch: { value: 9 }, uLamp: { value: 0 }, uFocal: { value: 1 }, uDpr: { value: 1 }, uRes: { value: new THREE.Vector2(1, 1) },
   uPaper: { value: C('#EDF1EF') }, uInk: { value: C('#10233F') }, uNightBg: { value: C('#061B3F') }, uGlowLine: { value: C('#8FC4FF') }, uHotColor: { value: C('#FF5B35') }, uKey: { value: new THREE.Vector3(-.45, .72, .62).normalize() },
 };
+/** The opening view: what it shows (metres, at the middle of the tank) and from where. */
+export const OPENING = { w: 1.12, h: .73, at: [0, .996, 0], turn: 24, tilt: 9, D: 4 };
 const TANK = { x: .4385, z: .2085, y0: .758, y1: 1.196 };       // inside of the glass, metres
 
 const HEAD = /* glsl */`
-  uniform sampler2D uCaustic; uniform float uTime, uSway, uNight, uSplit, uFlood, uFloor, uLamp, uFocal, uDpr; uniform vec2 uRes; uniform vec3 uPaper, uInk, uNightBg, uGlowLine, uHotColor, uKey;
+  uniform sampler2D uCaustic; uniform float uTime, uSway, uNight, uSplit, uFlood, uFloor, uSketch, uLamp, uFocal, uDpr; uniform vec2 uRes; uniform vec3 uPaper, uInk, uNightBg, uGlowLine, uHotColor, uKey;
   float nightHere(){ return max(uNight, step(uSplit, gl_FragCoord.y)); }`.replace(/float nightHere.*\n?/, '');
-const NIGHT = /* glsl */`float blank(float y){ return 1. - smoothstep(uFloor - .030, uFloor + .004, y); } float nightHere(){ return max(uNight, step(uSplit, gl_FragCoord.y)); }`;
+const NIGHT = /* glsl */`float inked(vec3 w, float who){ return uSketch > 8. ? 1. : (uSketch - (who - .5)*.11 + .016*sin(w.x*47. + w.z*31.) + .011*sin(w.x*113. - w.y*60.) - w.y)/.055; }
+  float blank(float y){ return 1. - smoothstep(uFloor - .030, uFloor + .004, y); } float nightHere(){ return max(uNight, step(uSplit, gl_FragCoord.y)); }`;
 
 // Where a point ends up: swaying if it is soft, moved with its part, or swimming if it is a fish.
 const PLACE = /* glsl */`
@@ -38,13 +41,13 @@ const SOLID_V = HEAD + PLACE + /* glsl */`
   #ifdef BLEED
     attribute vec4 _bleed; varying vec3 vBleed;
   #endif
-  varying vec4 vColor, vGlow, vSet; varying vec3 vN, vV, vW, vM; varying vec2 vKind;
+  varying vec4 vColor, vGlow, vSet; varying vec3 vN, vV, vW, vM; varying vec3 vKind;
   void main(){
     vec4 w = worldOf(position), mv = viewMatrix * w; vec3 n = normalize(mat3(modelMatrix) * normal);
     #ifdef FISH
       n = mat3(instanceMatrix) * n;
     #endif
-    vN = normalize(mat3(viewMatrix) * n); vM = n; vV = -mv.xyz; vW = w.xyz; vColor = color; vGlow = _glow; vSet = lookOf(); vKind = vec2(_part.y, uFocal/max(.05, -mv.z)*.001);
+    vN = normalize(mat3(viewMatrix) * n); vM = n; vV = -mv.xyz; vW = w.xyz; vColor = color; vGlow = _glow; vSet = lookOf(); vKind = vec3(_part.y, uFocal/max(.05, -mv.z)*.001, _part.z/255.);
     vColor.a = color.a; vSet.w = _look.x + floor(_look.y + .5)*2.;
     #ifdef BLEED
       vBleed = _bleed.rgb;
@@ -66,11 +69,12 @@ const PATTERNS = NIGHT + /* glsl */`
 float caustic(vec2 p, float t){ vec2 q = p*.159; return min(texture2D(uCaustic, q + vec2(t*.031, t*.019)).r, texture2D(uCaustic, q*1.13 - vec2(t*.027, -t*.023) + .37).r)*1.9; }`;
 
 const SOLID_F = HEAD + PATTERNS + /* glsl */`
-  varying vec4 vColor, vGlow, vSet; varying vec3 vN, vV, vW, vM; varying vec2 vKind;
+  varying vec4 vColor, vGlow, vSet; varying vec3 vN, vV, vW, vM; varying vec3 vKind;
   #ifdef BLEED
     varying vec3 vBleed;
   #endif
   void main(){
+    float pen = inked(vW, vKind.z); if (pen < 0.) discard;
     float night = nightHere(), kind = floor(vKind.x + .5), ppm = vKind.y, metal = floor(vSet.w*.5), gloss = vSet.w - metal*2., ao = vColor.a; vec3 base = vColor.rgb, fluor = vGlow.rgb, mm = vW*1000.; float ga = vGlow.a;
     vec3 N = normalize(vN), V = normalize(vV), M = normalize(vM); if (!gl_FrontFacing) { N = -N; M = -M; }
     float fill = vSet.x * smoothstep(uFlood - .012, uFlood + .012, vW.y + .010*sin(vW.x*23. + uTime*1.3) + .006*sin(vW.x*61. - uTime*2.1));
@@ -83,7 +87,7 @@ const SOLID_F = HEAD + PATTERNS + /* glsl */`
     float band = smoothstep(.58, .63, w)*(1. - smoothstep(.80, .85, w)); lit = mix(lit, vec3(1.), metal*band*.45); lit = mix(lit, uPaper, fres*mix(.10, .26, gloss)*(1. - lum*.6));
     float dots_ = 0., ca = 0., deep = 0.;
     if (living) {
-      dots_ = stipple(mm, M, 1. - t*(.45 + .55*ao) - .06, ppm); deep = (1. - smoothstep(-.20, .17, vW.z))*(kind == 4. ? .16 : .42);
+      dots_ = stipple(mm, M, (1. - t*(.45 + .55*ao) - .06)*min(1., pen), ppm); deep = (1. - smoothstep(-.20, .17, vW.z))*(kind == 4. ? .16 : .42);
       if (vW.y < ${TANK.y1.toFixed(3)}) ca = caustic(vec2(vW.x + vW.y*.22, vW.z*1.3 - vW.y*.31)*15., uTime*.42)*smoothstep(-.05, .75, M.y)*(kind == 4. ? .7 : 1.);
       lit = mix(lit, mix(uInk, base*.42, .55), dots_*(kind == 4. ? .22 : .42)); lit += ca*.20*(1. - lit*.4); lit = mix(lit, vec3(.86,.925,.94), deep*.55);
     }
@@ -101,22 +105,22 @@ const SOLID_F = HEAD + PATTERNS + /* glsl */`
   }`;
 
 const HULL_V = HEAD + PLACE + /* glsl */`
-  attribute vec4 _glow; uniform float uPx; varying vec4 vGlow, vSet; varying float vY;
+  attribute vec4 _glow; uniform float uPx; varying vec4 vGlow, vSet; varying vec4 vY;
   void main(){
     vec4 w = worldOf(position), mv = viewMatrix * w, clip = projectionMatrix * mv; vec3 n = normalize(mat3(modelMatrix) * normal);
     #ifdef FISH
       n = mat3(instanceMatrix) * n;
     #endif
     n = normalize(mat3(viewMatrix) * n); vec2 d = n.xy; float L = length(d); d = L > 1e-4 ? d/L : vec2(0.); vec4 back = projectionMatrix * vec4(mv.xyz*1.0006 - vec3(0., 0., .0016), 1.);
-    clip.xy += d*uPx*uDpr*2./uRes*clip.w; clip.z = back.z/back.w*clip.w; vGlow = _glow; vSet = lookOf(); vY = w.y; gl_Position = clip;
+    clip.xy += d*uPx*uDpr*2./uRes*clip.w; clip.z = back.z/back.w*clip.w; vGlow = _glow; vSet = lookOf(); vY = vec4(w.xyz, _part.z/255.); gl_Position = clip;
   }`;
 const HULL_F = HEAD + NIGHT + /* glsl */`
-  varying vec4 vGlow, vSet; varying float vY;
-  void main(){ float night = nightHere(); vec3 g = mix(uGlowLine*.62, vGlow.rgb*.34, min(1., vGlow.a*1.2)); vec3 c = mix(uInk, g, night); c = mix(c, uHotColor*.8, vSet.z); gl_FragColor = vec4(mix(c, mix(uPaper, uNightBg, night), max(vSet.y, blank(vY))), 1.); }`;
+  varying vec4 vGlow, vSet; varying vec4 vY;
+  void main(){ float pen = inked(vY.xyz, vY.w); if (pen < 0.) discard; float night = nightHere(); vec3 g = mix(uGlowLine*.62, vGlow.rgb*.34, min(1., vGlow.a*1.2)); vec3 c = mix(uInk, g, night); c = mix(c, uHotColor*.8, vSet.z); gl_FragColor = vec4(mix(c, mix(uPaper, uNightBg, night), max(max(vSet.y, blank(vY.y)), uSketch > 8. ? 0. : 1. - smoothstep(1.2, 2.4, pen))), 1.); }`;      // an outline goes on after its shape, so the inside of a half-drawn rock never shows
 
 // A line is two triangles, widened on screen. Fine lines fade before they clog; a line can also grow, as if a pen were drawing it.
 const LINE_V = HEAD + /* glsl */`
-  attribute vec3 iA, iB; attribute vec4 iPart; uniform float uWide, uFine; varying vec4 vSet; varying vec4 vL;
+  attribute vec3 iA, iB; attribute vec4 iPart; uniform float uWide, uFine; varying vec4 vSet; varying vec4 vL; varying vec4 vInk;
   #ifdef FISH
     attribute vec3 iSwim; attribute vec4 m0, m1, m2, m3;
     vec4 put(vec3 p){ vec4 l = modelMatrix * vec4(p, 1.); float tail = 1. - smoothstep(-.62, .12, l.x/iSwim.z); l.z += tail*tail*.11*iSwim.z*sin(l.x/iSwim.z*4.2 + iSwim.x + uTime*iSwim.y)*uSway; return mat4(m0, m1, m2, m3) * l; }
@@ -133,16 +137,16 @@ const LINE_V = HEAD + /* glsl */`
     float flag = floor(iPart.y + .5), fine = mod(flag, 2.), dark = step(1.5, flag); vec4 wa = put(iA), wb = put(iB); wb = mix(wa, wb, clamp(vSet.w, 0., 1.)); vec4 a = projectionMatrix*viewMatrix*wa, b = projectionMatrix*viewMatrix*wb;
     vec2 sa = a.xy/a.w*uRes*.5, sb = b.xy/b.w*uRes*.5, d = sb - sa; float L = length(d); d = L > 1e-3 ? d/L : vec2(1., 0.); float wide = mix(uWide, uFine, fine)*uDpr, half_ = wide*.5 + .6;
     vec4 c = position.x < .5 ? a : b; vec2 o = vec2(-d.y, d.x)*position.y*half_ + d*(position.x*2. - 1.)*wide*.35; c.xy += o/(uRes*.5)*c.w; c.z -= .00035*c.w; 
-    float ppm = uFocal/max(.05, a.w)*.001/uDpr, seen = fine > .5 ? smoothstep(.55, 1.5, ppm) : 1.; vL = vec4(position.y*half_, wide*.5, (fine > .5 ? .70*seen : 1.)*(dark > .5 ? .32 + .48*smoothstep(.5, 1.4, ppm) : 1.), mix(wa.y, wb.y, position.x)); vSet.w = dark; gl_Position = vL.z < .02 ? vec4(2., 2., 2., 1.) : c;
+    float ppm = uFocal/max(.05, a.w)*.001/uDpr, seen = fine > .5 ? smoothstep(.55, 1.5, ppm) : 1.; vL = vec4(position.y*half_, wide*.5, (fine > .5 ? .70*seen : 1.)*(dark > .5 ? .32 + .48*smoothstep(.5, 1.4, ppm) : 1.), mix(wa.y, wb.y, position.x)); vInk = vec4(mix(wa.xyz, wb.xyz, position.x), vSet.w > 1.5 ? -1. : iPart.z/255.); vSet.w = dark; gl_Position = vL.z < .02 ? vec4(2., 2., 2., 1.) : c;
   }`;
 const LINE_F = HEAD + NIGHT + /* glsl */`
-  varying vec4 vSet; varying vec4 vL;
-  void main(){ float night = nightHere(), dark = vSet.w*vSet.x; vec3 day = mix(uInk, vec3(.56,.63,.68), dark), c = mix(day, uGlowLine*mix(.62, .5, vSet.w), night); c = mix(c, uHotColor*.7, vSet.z*.5); float a = (1. - smoothstep(vL.y - .5, vL.y + .5, abs(vL.x)))*vL.z*(1. - vSet.y)*(1. - blank(vL.w)); gl_FragColor = vec4(c, a); }`;
+  varying vec4 vSet; varying vec4 vL; varying vec4 vInk;
+  void main(){ if (vInk.w >= 0. && inked(vInk.xyz, vInk.w) < 0.) discard; float night = nightHere(), dark = vSet.w*vSet.x; vec3 day = mix(uInk, vec3(.56,.63,.68), dark), c = mix(day, uGlowLine*mix(.62, .5, vSet.w), night); c = mix(c, uHotColor*.7, vSet.z*.5); float a = (1. - smoothstep(vL.y - .5, vL.y + .5, abs(vL.x)))*vL.z*(1. - vSet.y)*(1. - blank(vL.w)); gl_FragColor = vec4(c, a); }`;
 
 const CLEAR_F = HEAD + NIGHT + /* glsl */`
-  varying vec4 vColor, vGlow, vSet; varying vec3 vN, vV, vW, vM; varying vec2 vKind;
+  varying vec4 vColor, vGlow, vSet; varying vec3 vN, vV, vW, vM; varying vec3 vKind;
   void main(){
-    float night = nightHere(), alpha = vColor.a; vec3 N = normalize(vN), V = normalize(vV), base = vColor.rgb; bool front = dot(N, V) > 0.; if (!front) N = -N; float fill = vSet.x*smoothstep(uFlood - .012, uFlood + .012, vW.y);
+    if (inked(vW, vKind.z) < 0.) discard; float night = nightHere(), alpha = vColor.a; vec3 N = normalize(vN), V = normalize(vV), base = vColor.rgb; bool front = dot(N, V) > 0.; if (!front) N = -N; float fill = vSet.x*smoothstep(uFlood - .012, uFlood + .012, vW.y);
     float nv = max(dot(N, V), 0.), e = 1. - nv, rim = smoothstep(.62, .95, e), nx = dot(N, normalize(vec3(uKey.x, .12, 0.))), streak = front ? smoothstep(.50, .54, nx)*(1. - smoothstep(.70, .74, nx)) + .7*smoothstep(.80, .82, nx)*(1. - smoothstep(.86, .88, nx)) : 0.;
     vec3 day = mix(mix(base, uPaper, mix(.88, .30, fill)), mix(uInk, base, .35*fill), rim); float aDay = mix(alpha*mix(.30, .62, fill)*(front ? 1. : .6), .50, rim); day = mix(day, vec3(1.), streak*.9); aDay = max(aDay, streak*.62*fill);
     float lit = vGlow.a; vec3 ngt = mix(mix(uNightBg*1.9, vGlow.rgb, lit), uGlowLine*.8, rim*.55*(1. - lit*.5)); float aN = mix(alpha*.42 + lit*.62, .46, rim); ngt = mix(ngt, uGlowLine, streak*.7); aN = max(aN, streak*.30);
@@ -153,8 +157,9 @@ const CLEAR_V = SOLID_V.replace('vColor.a = color.a;', 'vColor.a = _look.z;').re
 const mat = (o, v, f, u = {}) => new THREE.ShaderMaterial({ uniforms: { ...env, ...u }, vertexShader: v, fragmentShader: f, ...o });
 const quad = new THREE.BufferAttribute(new Float32Array([0, -1, 0, 1, -1, 0, 1, 1, 0, 0, 1, 0]), 3), quadIx = new THREE.BufferAttribute(new Uint16Array([0, 1, 2, 0, 2, 3]), 1);
 
-export async function load(url) {
-  const g = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(url), nodes = {}; for (const o of g.scene.children) nodes[o.name] = o; return { nodes, meta: g.scene.userData };
+/** `from` is an address, or the bytes themselves if the page already asked for them. */
+export async function load(from) {
+  const l = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder), g = await (typeof from === 'string' ? l.loadAsync(from) : l.parseAsync(from, '')), nodes = {}; for (const o of g.scene.children) nodes[o.name] = o; return { nodes, meta: g.scene.userData };
 }
 
 // Copies (three trays, four buckles) are stored once and repeated here.
@@ -230,16 +235,16 @@ export function water() {
 const RAY = /* glsl */`float rays(vec3 w){ float d = ${LAMP.toFixed(2)} - w.y, u = w.x/d + w.z*.4; return .5 + .22*sin(u*17. + uTime*.13) * sin(u*7.3 - uTime*.09 + 1.) + .18*sin(u*41. - uTime*.21 + 2.)*sin(u*23. + uTime*.17) + .10*sin(u*83. + uTime*.3); }`;
   const wall = new THREE.Mesh(new THREE.PlaneGeometry(TANK.x * 2, h), mat({ transparent: true, depthWrite: false }, V, HEAD + PATTERNS + RAY + /* glsl */`varying vec3 vW;
     void main(){ float night = nightHere(), y = (vW.y - ${TANK.y0})/${h.toFixed(3)}, r = rays(vW), side = 1. - smoothstep(.15, .50, abs(vW.x)); float f = smoothstep(uFlood - .012, uFlood + .012, vW.y + .010*sin(vW.x*23. + uTime*1.3));
-      vec3 day = mix(vec3(.735,.865,.900), vec3(.880,.945,.955), smoothstep(0., 1., y)) + (r - .5)*.10*y; vec3 deep = vec3(.010,.042,.150), glow = vec3(.050,.215,.700); vec3 ngt = mix(deep, glow, pow(clamp(y, 0., 1.), 1.5)*(.35 + .65*side)*(.55 + .75*r)); gl_FragColor = vec4(mix(day, ngt, night), mix(f, 1., night)); }`)); wall.position.set(0, TANK.y0 + h / 2, -TANK.z); wall.renderOrder = -5; group.add(wall);
+      vec3 day = mix(vec3(.735,.865,.900), vec3(.880,.945,.955), smoothstep(0., 1., y)) + (r - .5)*.10*y; vec3 deep = vec3(.010,.042,.150), glow = vec3(.050,.215,.700); vec3 ngt = mix(deep, glow, pow(clamp(y, 0., 1.), 1.5)*(.35 + .65*side)*(.55 + .75*r)); gl_FragColor = vec4(mix(day, ngt, night), mix(f, 1., night)*clamp(inked(vW, .5), 0., 1.)); }`)); wall.position.set(0, TANK.y0 + h / 2, -TANK.z); wall.renderOrder = -5; group.add(wall);
   const beam = new THREE.Mesh(new THREE.PlaneGeometry(TANK.x * 2, h), mat({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }, V, HEAD + PATTERNS + RAY + /* glsl */`varying vec3 vW;
-    void main(){ float night = nightHere(), y = (vW.y - ${TANK.y0})/${h.toFixed(3)}, r = smoothstep(.50, .92, rays(vW)), edge = (1. - smoothstep(.30, .43, abs(vW.x))); gl_FragColor = vec4(mix(vec3(1.), vec3(.16,.42,1.), night), r*pow(clamp(y, 0., 1.), 1.3)*edge*mix(.16, .50, night)*smoothstep(uFlood - .1, uFlood + .1, vW.y)); }`));
+    void main(){ float night = nightHere(), y = (vW.y - ${TANK.y0})/${h.toFixed(3)}, r = smoothstep(.50, .92, rays(vW)), edge = (1. - smoothstep(.30, .43, abs(vW.x))); gl_FragColor = vec4(mix(vec3(1.), vec3(.16,.42,1.), night), r*pow(clamp(y, 0., 1.), 1.3)*edge*mix(.16, .50, night)*smoothstep(uFlood - .1, uFlood + .1, vW.y)*clamp(inked(vW, .5), 0., 1.)); }`));
   beam.position.set(0, TANK.y0 + h / 2, .10); beam.renderOrder = 4; group.add(beam);
   // the lamp's light on its way down to the water, once it is blue
   const cone = new THREE.Mesh(new THREE.PlaneGeometry(1, LAMP - TANK.y1), mat({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }, V, HEAD + NIGHT + /* glsl */`varying vec3 vW; void main(){ float t = (${LAMP.toFixed(2)} - vW.y)/${(LAMP - TANK.y1).toFixed(3)}, half_ = mix(.150, .400, t), x = abs(vW.x)/half_; gl_FragColor = vec4(vec3(.16,.42,1.), (1. - smoothstep(.55, 1., x))*mix(.42, .16, t)*nightHere()*uLamp); }`)); cone.position.set(0, (LAMP + TANK.y1) / 2, 0); cone.renderOrder = 4; group.add(cone);
   // drifting specks
   const n = 170, P = new Float32Array(n * 3); for (let i = 0; i < n; i++) P.set([(Math.random() * 2 - 1) * TANK.x * .96, Math.random(), (Math.random() * 2 - 1) * TANK.z * .92], i * 3);
   const motes = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(P, 3)), mat({ transparent: true, depthWrite: false }, HEAD + /* glsl */`varying float vA; void main(){ float k = fract(position.y - uTime*.006*(1. + fract(position.x*91.))), s = fract(position.x*517.3); vec3 w = vec3(position.x + .012*sin(uTime*.23 + s*40.), mix(${TANK.y0 + .045}, ${TANK.y1 - .01}, k), position.z + .010*cos(uTime*.19 + s*70.)); vec4 mv = viewMatrix*vec4(w, 1.); vA = (.25 + .75*s)*smoothstep(0., .1, k)*(1. - smoothstep(.9, 1., k))*(.6 + .4*sin(uTime*1.1 + s*30.)); gl_PointSize = clamp(uFocal/-mv.z*.0011*(.6 + s), 1.2*uDpr, 5.*uDpr); gl_Position = projectionMatrix*mv; }`,
-    HEAD + NIGHT + 'varying float vA; void main(){ float d = length(gl_PointCoord - .5), n = nightHere(); gl_FragColor = vec4(mix(vec3(1.), vec3(.62,.86,1.), n), (1. - smoothstep(.1, .5, d))*vA*mix(.55, .75, n)*step(uFlood, -1.)); }')); motes.frustumCulled = false; motes.renderOrder = 4.5; group.add(motes); return group;
+    HEAD + NIGHT + 'varying float vA; void main(){ float d = length(gl_PointCoord - .5), n = nightHere(); gl_FragColor = vec4(mix(vec3(1.), vec3(.62,.86,1.), n), (1. - smoothstep(.1, .5, d))*vA*mix(.55, .75, n)*step(uFlood, -1.)*step(8., uSketch)); }')); motes.frustumCulled = false; motes.renderOrder = 4.5; group.add(motes); return group;
 }
 
 /** The dancing net of light on the sand, drawn once into a small tile that repeats without a seam. */
@@ -252,7 +257,7 @@ export function caustics(r) {
 export function halos(list) {
   const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 1, -1, 0, 1, 1, 0, -1, 1, 0]), 3)); g.setIndex(quadIx); g.setAttribute('iAt', new THREE.InstancedBufferAttribute(new Float32Array(list.flatMap(l => l.slice(0, 4))), 4)); g.setAttribute('iHue', new THREE.InstancedBufferAttribute(new Float32Array(list.flatMap(l => l.slice(4, 7))), 3)); g.instanceCount = list.length;
   const m = new THREE.Mesh(g, mat({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }, HEAD + 'attribute vec4 iAt; attribute vec3 iHue; varying vec2 vP; varying vec3 vC; void main(){ vP = position.xy; vC = iHue; vec4 mv = viewMatrix*vec4(iAt.xyz, 1.); mv.xy += position.xy*(iAt.w*2.3 + .028); mv.z += .03; gl_Position = projectionMatrix*mv; }',
-    HEAD + NIGHT + 'varying vec2 vP; varying vec3 vC; void main(){ float d = 1. - min(1., length(vP)); gl_FragColor = vec4(vC, d*d*d*.42*nightHere()); }')); m.frustumCulled = false; m.renderOrder = 4.2; return m;
+    HEAD + NIGHT + 'varying vec2 vP; varying vec3 vC; void main(){ float d = 1. - min(1., length(vP)); gl_FragColor = vec4(vC, d*d*d*.42*nightHere()*(uSketch > 8. ? 1. : 0.)); }')); m.frustumCulled = false; m.renderOrder = 4.2; return m;
 }
 
 /** Points the camera. Target t (metres) lands on the screen at (cx, cy), at s pixels per metre, seen from `turn` and `tilt` degrees at distance D. */
