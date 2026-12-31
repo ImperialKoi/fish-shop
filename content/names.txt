@@ -1,0 +1,315 @@
+0|hose-connector||Songbao|AQ-901F,903F,905F|
+1|lamp-socket|T8|||10
+2|tube-connector|3–6 mm|||100
+3|uv-lamp|11 W|||
+4|uv-lamp|13 W, G23|||
+5|uv-lamp|13 W, G23|||
+6|uv-lamp|13 W, G23|Jebao,SUNSUN,Grech||
+7|uv-lamp|13 W, G23|Jebao,SUNSUN,Grech||
+8|uv-lamp|13 W, G23|||
+9|uv-lamp|13 W, G23|SUNSUN|JUP-23|
+10|uv-lamp|9 W|SUNSUN|JUP-01|2
+11|uv-lamp|LB4000|Germ Guardian|AC4825 AC4850PT AC4300BPTCA|2
+12|uv-lamp|11 W|||2
+13|uv-lamp|11 W|||2
+14|uv-lamp|13 W, G23|||2
+15|uv-lamp|13 W, G23|Jebao,SUNSUN,Grech||2
+16|uv-lamp|13 W||D200 R18 R18D R2000|2
+17|uv-lamp|36 W, 2G11|Jebao,Jebo,SUNSUN||2
+18|uv-lamp|7 W||PFUV-25,40 SP7UV|2
+19|uv-lamp|7 W, G23|||2
+20|halide-de|150 W|||2
+21|halide-se|250 W, E40|||2
+22|halide-de|250 W, FC2|||2
+23|halide-se|400 W, E40|||2
+24|halide-de|70 / 150 W|||2
+25|halide-de|70 W|||2
+26|cover-gasket||SUNSUN|HW-302,303,304|2
+27|lamp-socket|T5, T5HO, T8|||2
+28|air-plug|4 mm|||20
+29|halide-se|250 W, E40|||
+30|uv-lamp|9 W, G23|||2
+31|uv-lamp|11 W|||3
+32|uv-lamp|13 W, G23|||3
+33|uv-lamp|7 W, G23|||3
+34|uv-lamp|9 W, G23|||3
+35|reservoir-conn||||3
+36|quartz|18 W|Jebo||3
+37|quartz|36 W|Jebo||3
+38|hose-seal||Jebo||3
+39|cartridge|PF-L|Top Fin|PF20 PF30 PF40 PF75|3
+40|uv-lamp|36 W, 2G11|Jebao,Coralife|PU-36W Turbo_Twist_12X|
+41|uv-lamp|36 W|Coralife|Turbo_Twist_12X|
+42|uv-clarifier|36 W|||
+43|uv-lamp|36 W, 2G11|||2
+44|sock-holder|4″ + 7″|||
+45|sock-holder|4″|||
+46|uv-lamp|5–13 W|SUNSUN|HW-303B,304B,404B JUP-01 CF500|4
+47|halide-de|150 W|||4
+48|halide-de|150 W|||4
+49|halide-se|250 W, E40|||4
+50|halide-de|250 W, FC2|||4
+51|halide-se|400 W, E40|||4
+52|halide-de|70 W|||4
+53|filter-sock|4″ × 12″, 200 µm|||4
+54|filter-sock|7″ × 16″, 200 µm|||4
+55|halide-se|400 W, E40|||
+56|dosing-head||||5
+57|pads||Songbao|AQ-901,903,905F|5
+58|uv-lamp|5 W|SUNSUN|CUV-305,505 JUP-02|
+59|uv-lamp|7 W, G23||PFUV-25,40 SP7UV|
+60|uv-lamp|9 W, G23||UVE9 CF400 CF500 UVCP-9|
+61|uv-lamp|9 W, G23||R18 R18W R18D D100 D200 A200|
+62|uv-lamp|9 W|Tetra||
+63|led-clamp|27 W, 6 + 3|||
+64|led-clamp|27 W, 6 + 2 + 1|||
+65|reservoir||||
+66|reservoir|2 × 1.5 L|||
+67|reservoir|3 × 1.5 L|||
+68|reservoir|4 × 1.5 L|||
+69|reservoir|3 × 1.5 L|||
+70|lid-holder||||4
+71|lamp-clip|E27|||
+72|test-strips|7 in 1|||
+73|led-clip|1 W, USB|||
+74|reservoir||||
+75|meter-sal-ph||||
+76|sponge-filter||||
+77|heater-ti||||
+78|led-clamp|18 W|||
+79|hanging-kit|12″|||
+80|hanging-kit|16–24″|||
+81|hanging-kit|30–36″|||
+82|hanging-kit|40–48″|||
+83|hanging-kit|50–60″|||
+84|sock-set||||
+85|surface-skimmer|5 W|||
+86|float-valve||||
+87|uv-submersible|3 / 5 W, USB|||
+88|rotor||ATMAN||
+89|rotor||ATMAN|AT-103,104,105,106,107|
+90|head-seal||ATMAN|AT-3335,3336 CF-600,800|
+91|valve||ATMAN|AT-3335S,3336S,3338S|
+92|basket-seal||ATMAN|AT-3337,3338 EF-3,4 CF-1000,1200|
+93|spout||ATMAN|AT EF CF DF|
+94|rotor||ATMAN|AT-203S,302S,303S,304S,305S,306S|
+95|valve||ATMAN|AT-3336S,3337S,3338S|
+96|basket-seal||ATMAN|AT-3338 EF-4 CF-1000,1200|
+97|head-seal||ATMAN|CF-2200,3200 UF-2400,3400|
+98|rotor||ATMAN|CF-2200,2400 UF-2200,2400|
+99|head-seal||ATMAN|CF-2200,2400 UF-2200,2400|
+100|valve||ATMAN|CF-2400 UF-2200,2400|
+101|valve||ATMAN|CF-600,800|
+102|rotor-cover||ATMAN|CF-600,800|
+103|head-seal||ATMAN|CF-1000,1200|
+104|suction-cup||ATMAN|CF-600,800,1000,1200|
+105|cover-gasket||ATMAN|CF-600,800|
+106|pads||ATMAN|CF-800,1200|
+107|head-seal||ATMAN|DF-1000,1300|
+108|spray-bar||ATMAN|DF-1300|
+109|head-seal||ATMAN|DF-500,700|
+110|rotor||ATMAN|DF-1000,1300|
+111|rotor||ATMAN|DF-1000,1300 AT-3338S|
+112|rotor||ATMAN|DF-1000,1300|
+113|seal||ATMAN|DF-500,700,1000,1300|
+114|switch-kit||ATMAN|DF-500,700|
+115|hose-seal||ATMAN|EF-1,2 AT-3335,3336 CF-600,800|
+116|valve-elbow||ATMAN|EF-1,2 AT-3335,3336 CF-600,800|
+117|rotor-cover||ATMAN|EF-3 CF-1000|
+118|valve-elbow||ATMAN|EF-3,4 AT-3337 CF-1000|
+119|priming-cap||ATMAN|EF-3,4|
+120|foot||ATMAN|EF AT CF|
+121|basket-seal||ATMAN|EF AT CF|
+122|rotor||ATMAN|EF-1,2 AT-3335,3336|
+123|head-seal||ATMAN|EF-1,2|
+124|valve||ATMAN|EF-1,2|
+125|seal||ATMAN|AT-3335,3337,3338 DF-500,700 CF-600,800,1000,1200|
+126|rotor||ATMAN|MP-6500,7500,8500,9500|
+127|rotor||ATMAN|PH-500,1100,2500,3000,3500|
+128|needle-rotor||ATMAN|PH-1100,2000,2500|
+129|head-seal||ATMAN|UF-2400 CF-2400|
+130|ato||||
+131|sponge-filter||||
+132|shaft||Aqueon|AQ2300|
+133|shaft||ATMAN|PH-1100|
+134|shaft||ATMAN|PH-2500|
+135|shaft||SUNSUN|HW-302,303,304,402,403,404,3000|
+136|led-bar|48 cm, RGB|CHNAITEKE||
+137|probe-holder|#1|||
+138|probe-holder|#2|||
+139|probe-holder|#4|||
+140|dosing-head|||DP-4 MC-03-M|
+141|tubing|3 × 5 mm, 2 m|||
+142|coral-feeder|||CFT1 CFT2|
+143|coral-feeder||||
+144|valve-3way|||CST-01F|
+145|steel-custom|1–15 mm|||
+146|shaft-custom||||
+147|pump-dc|600 L/h, 12 V|||
+148|reservoir|1.5 L|||
+149|reservoir|2.5 L|||
+150|test-strips|16 in 1|||
+151|filter-sock|4″ / 7″, 200 µm|||
+152|fish-feeder||||
+153|shrimp-feeder||||
+154|feeding-ring||||
+155|thermometer||||3
+156|tubing|3 × 5 mm, 2 m|||
+157|rotor||Hailea|HX|
+158|diaphragm|||HJA-20,30,50,80 HJB-100,120|2
+159|ato|||HL-233|
+160|halide-socket|250 W, FC2|||2
+161|pipe-set||SUNSUN|HW-602B,603B|
+162|controller||Jebao|DCP-2500,3500,4000,5000,6500,8000,15000,18000,20000|
+163|controller||Jebao|DCT DCS|
+164|uv-lamp|5–36 W|Jebo||
+165|priming-cap||Jebo|803 805 809 810 815 819|
+166|pump-cover||Jebo|825 828 829 835 838 839|
+167|basket-seal||Jebo|AP-803,805,809,809B,810,815,819|
+168|latch||Jebo|AP-803,805,809,809B,810,815,819,819B|
+169|basket-cover||Jebo|835 838 839|
+170|rotor||Jebo|803 805 809 810 819 825|
+171|valve||Jebo||
+172|wavemaker|3000 L/h|SUNSUN|JVP-101A|
+173|wavemaker|1300 GPH|SUNSUN|JVP-102A|
+174|wavemaker|1500 L/h|SUNSUN|JVP-110|
+175|uv-lamp|13 W, G23|Jebao,Grech||
+176|extension-tube|1 m|||
+177|reservoir|1.5 L|||
+178|pads||SUNSUN|HW-302,303A,303B,304A,304B,402A,402B,403A,403B,404A,404B,505A,505B|2
+179|halide-de|150 W|Marine Color||
+180|halide-de|250 W, FC2|Marine Color||
+181|uv-lamp|3 W|SUNSUN|CUV-303|
+182|pump-dc|240 L/h, 12 V|Marine Color||
+183|filter-sock|4″ × 16″, 200 µm|Marine Color||4
+184|halide-de|70 W|Marine Color||
+185|ato||Marine Color||
+186|hob-skim||Marine Color||
+187|divider-clip|67 × 57 mm|Marine Color||2
+188|hose-holder||Marine Color||
+189|probe-holder|×3|Marine Color||
+190|head-seal||SUNSUN|HW-603,603B|
+191|co2-tubing|6 × 4 mm, 16 ft|Marine Color||
+192|pump-dc|12 V|Marine Color||
+193|dosing-bracket||Marine Color|MC-03-M MC-03-S BM-TO1 TO2 DP-4|
+194|dosing-3||Marine Color|MCD-3-M|
+195|dosing-add||Marine Color|MCD-3-S|
+196|sock-holder|2 × 4″|Marine Color||
+197|pump-head||SUNSUN|HW-303B|
+198|pump-head||SUNSUN|HW-304B|
+199|flex-pipe|20 mm, 30 cm|Marine Color||
+200|dosing-6||Marine Color|MCD-6|
+201|valve||SUNSUN|HW-302,303,304,402,403,404,3000|
+202|fountain-pump||Marine Color||
+203|quartz||SUNSUN|HW-5000|
+204|reactor|1 L|Marine Source|BPR1.0|
+205|reactor|2.2 L|Marine Source|BPR2.2|
+206|reactor|4.3 L|Marine Source|BPR4.3|
+207|reactor||Marine Source|BRD1.2|
+208|reservoir|0.8–5 L|Marine Source||
+209|biopellets-l||Marine Source||
+210|biopellets||Marine Source||
+211|water-container|4.6 L|Marine Source||
+212|skimmer|150 L|Marine Source|RDC-150|
+213|skimmer|250 L|Marine Source|RDC-250|
+214|needle-pump||Marine Source|SP1|
+215|needle-pump||Marine Source|SP2|
+216|needle-pump||Marine Source|SP3|
+217|temp-probe||||
+218|light-timer||Odyssea|EVO|
+219|hob-filter||Odyssea|CFS-130|
+220|pads||Odyssea|CFS-130|
+221|surface-skimmer|450 L|Odyssea|Clean_100|
+222|ballast|18–80 W|Odyssea||
+223|u-tube|¾–1″|Odyssea||
+224|head-seal||Tetra|EX-60,75,90,120|
+225|level-sensor||||
+226|cover-gasket||ATMAN|AT-3337 EF-4 CF-1200|
+227|valve||ATMAN|DF-1000,1300|
+228|quartz||SUNSUN|HW-303B,403B|
+229|quartz||SUNSUN|HW-304A,304B,404A,404B|
+230|quartz||SUNSUN|JUP-21,22,23|
+231|valve||SUNSUN|HW-302,303,304,402,403,404,3000|
+232|quartz||SUNSUN|CPF-180,250,280,2500,5000,10000,15000|
+233|uv-lamp|13 W, G23|||2
+234|meter-5||||
+235|latch||SUNSUN|HW-302,303A,303B,304A,304B,404A,404B,504A,504B|
+236|skimmer-pump|||HP1500 HP2500 HP4000|
+237|orp-controller||Weipro|ORP-3010|
+238|venturi||Red Devil||
+239|needle-rotor||Red Devil|SP1 SP2 SP3|
+240|refractometer||||
+241|led-clip|12 W|SEVEN MASTER||
+242|gravel-cleaner|2.5 m|||
+243|dosing-motor||||
+244|feeding-cover||||
+245|reservoir-lid|7 cm|||
+246|coral-stand||||
+247|steel-shaft|18–150 W|||
+248|uv-lamp|11 W, G23|SUNSUN||
+249|uv-lamp|11 W, G23|SUNSUN||
+250|uv-lamp|5 W, T5F|SUNSUN|JUP-02 CUV-305,505|
+251|uv-lamp|7 W, G23|SUNSUN||
+252|uv-lamp|9 W, G23|SUNSUN||
+253|rotor||SUNSUN|HW-3000|
+254|quartz||SUNSUN|HW-3000|
+255|head-seal||SUNSUN|CPF-1500|
+256|inlet-tube||SUNSUN|HW-302,303,304,402,403,404|
+257|outlet-tube||SUNSUN|HW-302,303,304,402,403,404|
+258|rotor||SUNSUN|CQB-2500,5000|
+259|rotor||SUNSUN|CQJ JP HQJ|
+260|rotor||SUNSUN|CUP-609|
+261|head-seal||SUNSUN|HW-302,303,304,403,404,602,602B,3000|
+262|hose-seal||SUNSUN|HW-302,303,304,403,404,602,602B,3000|
+263|rotor||SUNSUN|HJ-1541,1542,1841,1843|
+264|rotor||SUNSUN|HQB-2000,2200,2500,3000,3500,4500,5000,5500|
+265|hose-connector||SUNSUN|HQB-2000,2200,2500,3000,3500,4500,5000,5500|
+266|rotor|500–3500|SUNSUN|HQP JQP|
+267|pipe-set||SUNSUN|HW-3000|
+268|rotor-cover||SUNSUN|HW-302,303,304|
+269|tray-lid||SUNSUN|HW-302,303,304|
+270|tray||SUNSUN|HW-302,303,304|
+271|valve|12 / 16 mm|SUNSUN|HW-602,602B,603,603B|
+272|pump-head||SUNSUN|HW-3000|
+273|rotor||SUNSUN|HW-302,303,304,3000|
+274|rotor||SUNSUN|HW-302A,302B,402A,402B|
+275|rotor||SUNSUN|HW-303A,303B,403A,403B|
+276|rotor||SUNSUN|HW-304A,304B,404A,404B|
+277|controller||SUNSUN|JDP-3500,5000,6000,10000,18000|
+278|hose-connector||SUNSUN|JDP-3500,5000,6000,10000,18000|
+279|rotor||SUNSUN|JDP-1000,1500,2000,3500|
+280|rotor||SUNSUN|JP-024F,025F|
+281|rotor||SUNSUN|JP-500G,700G,900G,1100G|
+282|hose-connector||SUNSUN|JTP-1800,2000,2500,3000,4000,5800,9000,10000,16000|
+283|quartz||SUNSUN|JUP-01,02,21,22,23 CUV-303,305,310|
+284|rotor||SUNSUN|JVP-101,102,110,201|
+285|rotor||SUNSUN|HJ-1100,1500,2200,2500,3000,4500,5500,6000|
+286|valve-set||SUNSUN|HW-302,303,304,402,403,404,3000,5000|
+287|rotor|1000–4500 L/h|SUNSUN|JGP XGP|
+288|magnet-base||SUNSUN|JVP-101,102,201,202|
+289|controller||SUNSUN|XDP-2000,2500,3500,4500,6000,7500|
+290|rotor||SUNSUN|XQP-1500,12500,13000,13500|
+291|rotor||SUNSUN|XQP-1500,2500,3000,3500|
+292|surface-skimmer||||
+293|rotor||Tetra|EX-60,75,90,120|
+294|rotor||Tetra|EX-400,600,700,1200|
+295|seal||Tetra|EX-60,75,90,1200|
+296|tube-holder|×4|||
+297|tube-holder|×6|||
+298|tube-holder|×8|||
+299|hose-holder||||
+300|uv-lamp|36 W, 2G11|Jebao||2
+301|uv-lamp|36 W, 2G11|||
+302|uv-lamp|36 W, 2G11|Coralife,Odyssea|Turbo_Twist|
+303|lamp-socket|T8|||
+304|lamp-socket|T8|||
+305|heater-digital|350 W|Weipro|MX-1019|
+306|ozonizer||Weipro|ET50 ET100 ET200|
+307|ph-probe||Weipro||
+308|ph-meter||Weipro|PH2000|
+309|ph-controller||Weipro|PH2010A|
+310|heater-ti|500–3000 W|Weipro||
+311|heater-steel|25–500 W|Xilong||
+312|cotton||Xinyou|1831|
+313|sponge-filter|||XY-2011|
+314|uv-submersible|3–11 W|yee||

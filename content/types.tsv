@@ -1,0 +1,116 @@
+uv-lamp	UV-C lamp	Lampe UV-C	Lámpara UV-C	Лампа УФ-C	uv
+halide-de	Double-ended HQI bulb	Ampoule HQI double culot	Bombilla HQI de doble extremo	Двухцокольная лампа HQI	
+halide-se	Single-ended HQI bulb	Ampoule HQI simple culot	Bombilla HQI de un extremo	Одноцокольная лампа HQI	
+lamp-socket	Waterproof lamp holder	Douille étanche	Portalámparas estanco	Влагозащищённый патрон	
+halide-socket	HQI lamp holder	Douille HQI	Portalámparas HQI	Патрон для лампы HQI	
+lamp-clip	Clip-on lamp holder	Support de lampe à pince	Portalámparas con pinza	Держатель лампы на зажиме	
+hanging-kit	Light hanging kit	Kit de suspension pour rampe	Kit para colgar la luz	Подвес для светильника	
+led-clamp	Clamp-on LED light	Rampe LED à pince	Luz LED con abrazadera	Светодиодный светильник на струбцине	
+led-clip	Clip-on LED light	Lampe LED à clip	Luz LED con clip	Светодиодный светильник на клипсе	
+led-bar	Underwater LED bar	Barre LED immergée	Barra LED sumergible	Подводная светодиодная лампа	
+light-timer	Light timer	Minuterie d'éclairage	Temporizador de luz	Таймер освещения	
+ballast	T5 ballast	Ballast T5	Balasto T5	Балласт T5	
+quartz	Quartz sleeve	Gaine en quartz	Funda de cuarzo	Кварцевая колба	
+uv-clarifier	UV clarifier	Clarificateur UV	Clarificador UV	УФ-осветлитель	uv
+uv-submersible	Submersible UV steriliser	Stérilisateur UV immergé	Esterilizador UV sumergible	Погружной УФ-стерилизатор	uv
+rotor	Impeller rotor	Rotor à turbine	Rotor con impulsor	Ротор с крыльчаткой	
+needle-rotor	Needle-wheel rotor	Rotor à picots	Rotor de agujas	Игольчатый ротор	
+needle-pump	Needle-wheel rotor pump	Pompe à rotor à picots	Bomba con rotor de agujas	Помпа с игольчатым ротором	
+shaft	Ceramic shaft	Axe en céramique	Eje cerámico	Керамическая ось	
+shaft-custom	Ceramic shaft, choose your size	Axe en céramique, taille au choix	Eje cerámico, medida a elegir	Керамическая ось, размер на выбор	
+steel-custom	Steel shaft, choose your size	Axe en acier inoxydable, taille au choix	Eje de acero inoxidable, medida a elegir	Стальная ось, размер на выбор	
+steel-shaft	Steel rotor shaft	Axe de rotor en acier inoxydable	Eje de rotor de acero inoxidable	Стальная ось ротора	
+rotor-cover	Impeller cover	Couvercle de turbine	Tapa del impulsor	Крышка крыльчатки	
+cover-gasket	Impeller cover gasket	Joint de couvercle de turbine	Junta de la tapa del impulsor	Прокладка крышки крыльчатки	
+head-seal	Main sealing ring	Joint principal	Junta principal	Главное уплотнительное кольцо	
+basket-seal	Basket seal	Joint de panier	Junta de la cesta	Уплотнение корзины	
+hose-seal	Hose connection seal	Joint de raccord	Junta de conexión	Уплотнение соединения шланга	
+seal	Seal ring	Joint d'étanchéité	Junta de goma	Уплотнительное кольцо	
+valve	Hose valve	Robinet de tuyau	Válvula de manguera	Кран для шланга	
+valve-elbow	Valve elbow	Coude de robinet	Codo de válvula	Угловой кран	
+valve-3way	Three-way tube connector	Raccord trois voies à robinet	Conector de tres vías con válvula	Тройник с краном	
+hose-connector	Hose connector	Raccord de tuyau	Conector de manguera	Штуцер для шланга	
+inlet-tube	Inlet tube	Tube d'aspiration	Tubo de entrada	Заборная трубка	
+outlet-tube	Outlet tube and spray bar	Tube de rejet et rampe	Tubo de salida y barra difusora	Выпускная трубка с флейтой	
+pipe-set	Inlet and outlet pipes	Tubes d'aspiration et de rejet	Tubos de entrada y salida	Заборная и выпускная трубки	
+valve-set	Valve and surface skimmer set	Kit robinet et écumeur de surface	Kit de válvula y skimmer de superficie	Комплект: кран и скиммер	
+spray-bar	Spray bar	Rampe de rejet	Barra difusora	Флейта	
+spout	Flat outlet nozzle	Buse de rejet plate	Boquilla de salida plana	Плоская насадка	
+suction-cup	Pipe suction cup	Ventouse pour tube	Ventosa para tubo	Присоска для трубки	
+latch	Lid latch	Clip de fermeture	Cierre de la tapa	Защёлка крышки	
+tray	Media tray	Panier de filtration	Cesta para material filtrante	Корзина для наполнителя	
+tray-lid	Top tray lid	Couvercle du panier supérieur	Tapa de la cesta superior	Крышка верхней корзины	
+basket-cover	Basket cover with seal	Couvercle de panier avec joint	Tapa de cesta con junta	Крышка корзины с уплотнением	
+pads	Filter pads	Mousses filtrantes	Esponjas filtrantes	Фильтрующие губки	
+cotton	Filter cotton	Ouate filtrante	Algodón filtrante	Фильтрующая вата	
+cartridge	Filter cartridges	Cartouches filtrantes	Cartuchos filtrantes	Фильтрующие картриджи	
+pump-head	Pump head	Tête de filtre	Cabezal del filtro	Голова фильтра	
+pump-cover	Pump cover	Couvercle de pompe	Tapa de la bomba	Крышка помпы	
+priming-cap	Priming cap	Bouchon d'amorçage	Tapón de cebado	Крышка заливного отверстия	
+foot	Rubber foot	Pied en caoutchouc	Pata de goma	Резиновая ножка	
+switch-kit	Switch kit	Kit interrupteur	Kit de interruptor	Комплект выключателя	
+venturi	Venturi tube	Tube Venturi	Tubo Venturi	Трубка Вентури	
+controller	Pump controller	Contrôleur de pompe	Controlador de bomba	Контроллер помпы	
+wavemaker	Wavemaker	Pompe de brassage	Bomba de circulación	Помпа течения	
+magnet-base	Magnet mount	Support magnétique	Soporte magnético	Магнитное крепление	
+pump-dc	DC pump	Pompe DC	Bomba DC	Помпа DC	
+fountain-pump	Submersible pump	Pompe submersible	Bomba sumergible	Погружная помпа	
+diaphragm	Air pump diaphragm	Membrane de pompe à air	Membrana para bomba de aire	Мембрана компрессора	
+dosing-3	Three-channel dosing pump	Pompe doseuse à trois canaux	Bomba dosificadora de tres canales	Дозирующая помпа, три канала	
+dosing-add	Three-channel add-on dosing pump	Extension trois canaux pour pompe doseuse	Ampliación de tres canales para bomba dosificadora	Дополнительный блок на три канала	
+dosing-6	Six-channel dosing pump	Pompe doseuse à six canaux	Bomba dosificadora de seis canales	Дозирующая помпа, шесть каналов	
+dosing-head	Dosing pump head	Tête de pompe doseuse	Cabezal de bomba dosificadora	Головка дозирующей помпы	
+dosing-motor	Dosing pump head with motor	Tête de pompe doseuse avec moteur	Cabezal dosificador con motor	Головка дозирующей помпы с мотором	
+dosing-bracket	Dosing pump bracket	Support de pompe doseuse	Soporte para bomba dosificadora	Кронштейн дозирующей помпы	
+reservoir	Dosing reservoir	Réservoir de dosage	Depósito de dosificación	Ёмкость для дозирования	
+reservoir-lid	Reservoir lid	Couvercle de réservoir	Tapa del depósito	Крышка ёмкости	
+reservoir-conn	Reservoir connector with tube	Raccord de réservoir avec tube	Conector de depósito con tubo	Штуцер ёмкости с трубкой	
+tube-holder	Tube holder	Support de tubes	Soporte para tubos	Держатель трубок	
+tubing	Silicone tubing	Tube silicone	Tubo de silicona	Силиконовая трубка	
+tube-connector	Soft tube connectors	Raccords pour tube souple	Conectores para tubo flexible	Соединители для мягкой трубки	
+extension-tube	Reservoir extension tube	Rallonge de tube pour réservoir	Tubo de extensión para depósito	Удлинительная трубка для ёмкости	
+air-plug	Air line end plugs	Bouchons pour tuyau à air	Tapones para tubo de aire	Заглушки для воздушной трубки	
+co2-tubing	CO2-proof tubing	Tuyau résistant au CO2	Tubo resistente al CO2	Шланг для CO2	
+ato	Auto top-off system	Osmolateur	Sistema de relleno automático	Система автодолива	
+float-valve	Float valve	Robinet à flotteur	Válvula de flotador	Поплавковый клапан	
+level-sensor	Water level sensor	Capteur de niveau d'eau	Sensor de nivel de agua	Датчик уровня воды	
+water-container	Top-off container	Réservoir de compensation	Depósito de relleno	Ёмкость для долива	
+meter-sal-ph	Salinity and pH monitor	Moniteur de salinité et de pH	Monitor de salinidad y pH	Монитор солёности и pH	
+meter-5	5-in-1 water meter	Testeur d'eau 5 en 1	Medidor de agua 5 en 1	Измеритель воды 5 в 1	
+ph-meter	pH monitor	Moniteur de pH	Monitor de pH	Монитор pH	
+ph-controller	pH controller	Contrôleur de pH	Controlador de pH	Контроллер pH	
+ph-probe	pH probe	Sonde pH	Sonda de pH	Электрод pH	
+orp-controller	ORP controller	Contrôleur redox	Controlador de ORP	Контроллер ОВП	
+refractometer	Salinity refractometer	Réfractomètre de salinité	Refractómetro de salinidad	Рефрактометр солёности	
+probe-holder	Probe holder	Support de sondes	Soporte para sondas	Держатель электродов	
+temp-probe	Temperature probe	Sonde de température	Sonda de temperatura	Датчик температуры	
+thermometer	Floating thermometer	Thermomètre flottant	Termómetro flotante	Плавающий термометр	
+test-strips	Water test strips	Bandelettes de test d'eau	Tiras para análisis de agua	Тест-полоски для воды	
+heater-ti	Titanium heater	Chauffage en titane	Calentador de titanio	Титановый нагреватель	
+heater-digital	Heater with controller	Chauffage avec contrôleur	Calentador con controlador	Нагреватель с контроллером	
+heater-steel	Stainless steel heater	Chauffage en acier inoxydable	Calentador de acero inoxidable	Стальной нагреватель	
+skimmer	Protein skimmer	Écumeur	Skimmer de proteínas	Флотатор	
+skimmer-pump	Skimmer pump with controller	Pompe d'écumeur avec contrôleur	Bomba de skimmer con controlador	Помпа флотатора с контроллером	
+surface-skimmer	Surface skimmer	Écumeur de surface	Skimmer de superficie	Поверхностный скиммер	
+reactor	Bio pellet reactor	Réacteur à biopellets	Reactor de biopellets	Реактор для биопеллет	
+biopellets	Biopellets	Biopellets	Biopellets	Биопеллеты	
+biopellets-l	Large biopellets	Gros biopellets	Biopellets grandes	Крупные биопеллеты	
+ozonizer	Ozonizer	Ozoniseur	Ozonizador	Озонатор	
+hob-filter	Hang-on canister filter	Filtre suspendu	Filtro de mochila	Навесной фильтр	
+hob-skim	Hang-on filter with surface skimmer	Filtre suspendu avec écumeur de surface	Filtro de mochila con skimmer de superficie	Навесной фильтр со скиммером	
+sponge-filter	Sponge filter	Filtre éponge	Filtro de esponja	Губчатый фильтр	
+filter-sock	Filter socks	Chaussettes filtrantes	Calcetines filtrantes	Фильтрующие мешки	
+sock-holder	Filter sock holder	Support de chaussette filtrante	Soporte para calcetín filtrante	Держатель фильтрующего мешка	
+sock-set	Filter sock with holder	Chaussette filtrante avec support	Calcetín filtrante con soporte	Фильтрующий мешок с держателем	
+coral-feeder	Coral feeder	Nourrisseur pour coraux	Alimentador de corales	Кормушка для кораллов	
+fish-feeder	Fish feeder	Nourrisseur pour poissons	Comedero para peces	Кормушка для рыб	
+shrimp-feeder	Feeding tube and dish	Tube et coupelle de nourrissage	Tubo y plato de alimentación	Трубка и тарелка для корма	
+feeding-ring	Floating feeding ring	Anneau de nourrissage flottant	Anillo de alimentación flotante	Плавающее кормовое кольцо	
+feeding-cover	Coral feeding cover	Cloche de nourrissage pour coraux	Campana para alimentar corales	Колпак для кормления кораллов	
+coral-stand	Coral stand	Support pour coraux	Soporte para corales	Подставка для кораллов	
+lid-holder	Tank lid clips	Supports de couvercle	Soportes para tapa	Держатели покровного стекла	
+divider-clip	Glass divider clips	Clips de séparation	Clips para separador	Клипсы для перегородки	
+hose-holder	Hose holder	Support de tuyau	Soporte para manguera	Держатель шланга	
+gravel-cleaner	Gravel cleaner	Cloche à vase	Sifón limpiafondos	Сифон для грунта	
+flex-pipe	Flexible outlet pipe	Tube de rejet articulé	Tubo de salida articulado	Гибкая выпускная трубка	
+u-tube	U-tube return	Retour en U	Retorno en U	U-образный возврат	
